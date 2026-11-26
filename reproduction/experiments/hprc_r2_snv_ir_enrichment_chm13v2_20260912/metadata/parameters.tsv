@@ -1,0 +1,15 @@
+parameter	value
+reference	T2T-CHM13v2/hs1
+chromosomes	chr1-chr22
+primary_samples	230
+vcf_filter	FILTER=PASS
+variant_type	sample-called alleles with one-base A/C/G/T REF and ALT
+within_sample_deduplication	one event per chromosome-position
+multiallelic_rule	all called non-reference alleles must be SNVs; mixed substitution classes excluded only from six-class secondary analysis
+caller_support_filter	none; CALLERS and NCALLERS are available but not used
+ir_mask	merged union of DW-IRF left and right arm bases; spacers excluded
+null	one circular offset for the complete merged IR mask per chromosome and iteration
+null_iterations	1000
+seed_base	20260912
+cohort_aggregation	arithmetic mean of per-individual statistics
+substitution_null	not run; secondary table is observed-only

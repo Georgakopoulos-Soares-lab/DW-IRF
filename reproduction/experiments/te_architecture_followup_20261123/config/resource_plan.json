@@ -1,0 +1,11 @@
+{
+  "execution": "local sequential chromosome processing, at most two concurrent stages",
+  "memory_budget": "4 GB target; DuckDB summaries capped at 2 GB and two threads",
+  "temporary_disk_estimate": "3-6 GB including experiment-local dependency, annotation fragments and result tables",
+  "external_data_bytes": 69976414,
+  "source_commit": "c1d7997a44391664a3b62c337b2abd707501e464",
+  "sequence": "reuse existing data/t2t_hs1/hs1.fa.gz; stream once for bounded validation samples",
+  "remote_jobs": "none",
+  "primary_l1_frame": "existing locus80 representatives; original all-retained arm union used as global coverage reference",
+  "assembly": "hs1 / T2T-CHM13v2 plus HG002 Y, checked using primary chromosome sizes"
+}

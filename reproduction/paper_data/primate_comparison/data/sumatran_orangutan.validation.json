@@ -1,0 +1,16 @@
+{
+  "species": "sumatran_orangutan",
+  "assembly": "mPonAbe1_v2.0_pri",
+  "catalogue": "${DWIRF_REPO_ROOT}/experiments/t2t_primate_dwirf_comparison_20260913/compact_results/sumatran_orangutan/sumatran_orangutan.all_arm1000_contained_filtered_compact.tsv.zst",
+  "catalogue_bytes": 1961181293,
+  "catalogue_sha256": "8e734a2cf13347f38d883e940cf814ed9ed723865edc5983ddfed6cadaee8a1d",
+  "archive_integrity_checked": true,
+  "expected_calls": 42903298,
+  "observed_calls": 42903298,
+  "chromosomes": 25,
+  "genome_bp": 3259084148,
+  "minimum_retained_arm_bp": 1000,
+  "invalid_coordinate_rows": 0,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

@@ -1,0 +1,19 @@
+{
+  "bundle": "hprc_inversions",
+  "status": "PASS",
+  "metrics": [
+    "any_arm_breakpoint",
+    "both_breakpoints_in_arms_without_same_ir_pair",
+    "same_ir_paired_arm_breakpoint"
+  ],
+  "null_draws": 3000,
+  "bootstrap_replicates": 5000,
+  "checks": [
+    "Actual observed bars have no interval artists; null bars and intervals match derived null draws",
+    "Three visible enrichment bars match the ratios; all three interval artists match 5000 block-bootstrap percentile endpoints"
+  ],
+  "source_hashes_unchanged": true,
+  "observed_intervals": "NA; no artists",
+  "null_reference_intervals": "Computed from matched iteration differences, not differences of quantiles",
+  "middle_and_paired_categories_disjoint": true
+}

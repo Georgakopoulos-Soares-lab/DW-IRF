@@ -1,0 +1,20 @@
+source_age_label	source_age_rank	source_clade	broad_age_class	ordered_age_index	notes
+1	1.0	All living / cellular organisms	ancient	0	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+2	2.0	Eukaryota	eukaryote	1	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+3	3.0	Opisthokonta	eukaryote	1	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+4	4.0	Holozoa	eukaryote	1	Pre-animal Holozoa remains eukaryote-specific.
+5	5.0	Metazoa	metazoan	2	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+6	6.0	Eumetazoa	metazoan	2	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+7	7.0	Bilateria	metazoan	2	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+9	9.0	Chordata	metazoan	2	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+10	10.0	Olfactores	metazoan	2	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+11	11.0	Craniata	vertebrate	3	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+12	12.0	Euteleostomi	vertebrate	3	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+13	13.0	Tetrapoda	vertebrate	3	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+14	14.0	Amniota	vertebrate	3	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+15.1	15.1	Mammalia: monotremes	mammal	4	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+15.2	15.2	Mammalia: marsupials	mammal	4	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+17	17.0	Boreoeutheria	mammal	4	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+18	18.0	Euarchontoglires	mammal	4	Six equally spaced broad ordinal steps, 0 oldest to 5 youngest; not elapsed evolutionary time.
+19.1	19.1	Primates: monkeys	primate	5	Earliest-source stratum; broad classes fixed before IR overlap. Primate sub-strata retained in detailed data.
+19.2	19.2	Primates: great apes	primate	5	Earliest-source stratum; broad classes fixed before IR overlap. Primate sub-strata retained in detailed data.

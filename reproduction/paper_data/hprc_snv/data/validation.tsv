@@ -1,0 +1,18 @@
+check	status	detail
+indexed_callset_count	PASS	231
+primary_individual_count	PASS	230
+primary_download_count	PASS	690
+download_failures	PASS	0
+preprocessed_sample_count	PASS	230
+vcf_contig_sizes	PASS	all sample VCF headers match CHM13v2
+sample_chrom_index_rows	PASS	5060
+sample_chrom_index_unique	PASS	no duplicates
+genomewide_sample_rows	PASS	230
+equal_weight_sum	PASS	1
+equal_weight_values	PASS	each row is 1/230
+observed_individual_mean_reproduced	PASS	recomputed=1.50245213642
+retained_snv_total_reproduced	PASS	890465638
+genomewide_null_iterations	PASS	1000
+chromosome_null_iterations	PASS	chr1:1000;chr10:1000;chr11:1000;chr12:1000;chr13:1000;chr14:1000;chr15:1000;chr16:1000;chr17:1000;chr18:1000;chr19:1000;chr2:1000;chr20:1000;chr21:1000;chr22:1000;chr3:1000;chr4:1000;chr5:1000;chr6:1000;chr7:1000;chr8:1000;chr9:1000
+empirical_upper_p_reproduced	PASS	0.000999000999000999
+empirical_lower_p_reproduced	PASS	1.0

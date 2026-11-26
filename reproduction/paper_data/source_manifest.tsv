@@ -1,0 +1,13 @@
+paper_bundle	primary_source	content
+benchmark	experiments/chry_irf_dwirf_benchmark_linear_20260721; poster_diagrams/make_chry_runtime_benchmark_poster.py	chrY runtime, memory, per-D, and worker-scaling summaries
+validation	experiments/synthetic_irf_dwirf_validation_20260909; experiments/chry_p1_lit_validation	synthetic recovery and chrY P1 orientation validation summaries
+curated_chry	experiments/t2t-chrY_curated_IR_detection	curated chrY coordinates, retained matches, and per-locus arm-union recovery
+ir_catalog	experiments/t2t_full_genome_sweep	chromosome call counts and arm/spacer geometry summaries
+ir_coverage	experiments/t2t_full_genome_sweep; experiments/paper_enrichment_analysis_20260909; experiments/hg38_t2t_ir_coverage_comparison_20260831; experiments/t2t_ir_arm_coverage_spacer_ge1kb_20260909; experiments/t2t_non_inverted_repeat_sweeps_20260831	IR arm-union, 1-Mb position bins, assembly/filter comparisons, and mirror coverage
+ir_context	experiments/paper_enrichment_analysis_20260909; experiments/enrichment_by_chromosome_20260726; experiments/ir_substrate_geometry_20260726	genomic-context enrichment and substrate geometry summaries
+tcga_snv	experiments/tcga_ir_repeat_enrichment_20260723	TCGA somatic mutation enrichment and plot tracks
+tcga_cna	experiments/tcga_cna_breakpoint_ir_enrichment_hg38_20260828	breakpoint, pairing, homology, and boundary-localization analyses
+tcga_sv	experiments/tcga_sv_ir_enrichment_hg38_20260910	tumor-weighted SV breakpoint analysis and validation
+hprc_snv	experiments/hprc_r2_snv_ir_enrichment_chm13v2_20260912	individual-weighted germline SNV analysis and validation
+hprc_inversions	experiments/hprc_r2_pav_inversion_ir_enrichment_chm13v2_20260912	authoritative inversion events, mappings, null iterations, and validation
+mirror_repeats	experiments/t2t_non_inverted_repeat_sweeps_20260831	collected mirror-repeat coverage and geometry

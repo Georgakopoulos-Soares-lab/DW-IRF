@@ -1,0 +1,2 @@
+annotation	annotation_bp	genome_bp	mutation_events_total	mutation_events_in_annotation	observed_fraction	expected_fraction	fold_enrichment	log2_enrichment	n_patients	ci95_low	ci95_high	log2_ci95_low	log2_ci95_high	bootstrap_replicates	seed	interval_method
+IR_arm	333671335	3088269832	830199114	132364667	0.1594372539886859	0.10804474775570712	1.475659458701121	0.5613598257833746	8942	1.4340570498000689	1.5219873928984171	0.5201024186189525	0.6059564085929283	5000	20261017	patient-block percentile bootstrap; original event-pooled estimator

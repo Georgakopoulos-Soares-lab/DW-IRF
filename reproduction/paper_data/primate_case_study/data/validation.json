@@ -1,0 +1,21 @@
+{
+  "candidate_ids": [
+    "C022",
+    "C034",
+    "C187",
+    "C173",
+    "C004"
+  ],
+  "n_candidates": 5,
+  "nonhuman_windows": 30,
+  "plot_rows": 35,
+  "hprc_mapping_rows": 245,
+  "hprc_records": 245,
+  "exact_cut_representations": 96,
+  "pair_validations": 7,
+  "extracted_sequence_hashes_verified": true,
+  "human_support_counts_reproduced": true,
+  "source_experiments_preserved": true,
+  "selected_from": "Top five of the completed broader-discovery case-study ranking",
+  "build_date": "2026-10-13"
+}

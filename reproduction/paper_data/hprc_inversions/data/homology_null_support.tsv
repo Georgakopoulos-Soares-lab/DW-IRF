@@ -1,0 +1,6 @@
+size_bin	null_iterations	mean_same_IR_events_per_iteration	median_same_IR_events_per_iteration	iterations_with_zero_same_IR_events	iterations_with_defined_homology	mean_individuals_when_homology_defined	median_individuals_when_homology_defined
+50_999bp	1000	0.003	0.0	997	3	1.0	1
+1kb_9999bp	1000	0.369	0.0	697	303	1.2178217821782178	1
+10kb_99999bp	1000	1.502	1.0	217	783	1.9144316730523627	2
+100kb_999999bp	1000	2.029	2.0	96	904	2.2367256637168142	2.0
+ge_1Mb	1000	0.07	0.0	933	67	1.044776119402985	1

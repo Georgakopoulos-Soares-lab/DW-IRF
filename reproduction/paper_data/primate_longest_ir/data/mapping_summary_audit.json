@@ -1,0 +1,46 @@
+{
+  "coordinates": "0-based half-open",
+  "arm_filter": "query aligned fraction >=0.5, identity>=0.70, aligned query bp>=min(10000,0.5*query length); primary and up to 10 secondary mappings retained",
+  "flank_filter": "primary; MAPQ>=20; aligned fraction>=0.7; identity>=0.7; collinear same-chromosome and same-strand before/after arm",
+  "orthology_caution": "Brackets are flanking-anchor inference, not resolved repeat boundaries. Genome-wide homology does not establish orthology. No hit does not establish absence. Up to 10 secondary hits limits repetitive copy sampling.",
+  "source_calls": 7,
+  "source_target_pairs": 49,
+  "arm_comparisons": 98,
+  "targets": {
+    "human": {
+      "raw_paf_alignments": 3389,
+      "filtered_arm_alignments": 128,
+      "unique_flank_alignments": 94
+    },
+    "chimpanzee": {
+      "raw_paf_alignments": 4963,
+      "filtered_arm_alignments": 469,
+      "unique_flank_alignments": 85
+    },
+    "bonobo": {
+      "raw_paf_alignments": 5066,
+      "filtered_arm_alignments": 529,
+      "unique_flank_alignments": 92
+    },
+    "gorilla": {
+      "raw_paf_alignments": 5935,
+      "filtered_arm_alignments": 592,
+      "unique_flank_alignments": 99
+    },
+    "sumatran_orangutan": {
+      "raw_paf_alignments": 1711,
+      "filtered_arm_alignments": 886,
+      "unique_flank_alignments": 90
+    },
+    "bornean_orangutan": {
+      "raw_paf_alignments": 2027,
+      "filtered_arm_alignments": 947,
+      "unique_flank_alignments": 83
+    },
+    "siamang": {
+      "raw_paf_alignments": 1018,
+      "filtered_arm_alignments": 150,
+      "unique_flank_alignments": 58
+    }
+  }
+}

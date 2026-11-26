@@ -1,0 +1,2 @@
+species	assembly	genome_bp	N_IRs	IRs_per_Gb	arm_union_bp	arm_coverage_fraction	arm_coverage_percent	median_arm_bp
+gorilla	mGorGor1_v2.0_pri	3545834224	41713769	11764162.215385059	824820541	0.2326167803946381	23.26167803946381	1482.5

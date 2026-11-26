@@ -1,0 +1,17 @@
+parameter	value
+available_bedpe_callsets	6636
+available_tumor_samples	5387
+full_metadata_tumor_samples	5395
+manifest_bedpe_files	6648
+missing_bedpe_files_skipped	12
+missing_tumor_samples	8
+circular_shift_iterations	1000
+ir_pairing_iterations	0
+seed_base	20260910
+callset_aggregation	arithmetic mean within tumor, then arithmetic mean across tumors
+sv_record_policy	generic BND records; no DEL/DUP/INV inference
+orientation_policy	raw BEDPE strands and ALT fields retained; descriptive strata only
+workflow_caller_identity	unavailable in supplied authoritative sample sheet, manifest, and generic BEDPE columns
+chromosome_scope_population	intrachromosomal events on the named chromosome
+homology_event_policy	minimum d across supporting catalogue IRs
+pairing_null_policy	skipped by user request

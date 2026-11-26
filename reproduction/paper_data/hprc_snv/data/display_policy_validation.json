@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "figures_rendered": 42,
+  "missingness_regressions": [
+    {
+      "bundle": "hprc_snv",
+      "NA_interval_no_artist": true,
+      "partly_missing_interval_no_artist": true,
+      "finite_zero_interval_preserved": true
+    },
+    {
+      "bundle": "tcga_cna",
+      "NA_interval_no_artist": true,
+      "partly_missing_interval_no_artist": true,
+      "finite_zero_interval_preserved": true
+    }
+  ],
+  "HPRC_tables": [
+    {
+      "table": "hprc_snv/data/genomewide.tsv",
+      "rows": 1,
+      "observed_interval_endpoints": "NA",
+      "missing_to_zero_conversion": false
+    },
+    {
+      "table": "hprc_snv/data/by_chrom.tsv",
+      "rows": 22,
+      "observed_interval_endpoints": "NA",
+      "missing_to_zero_conversion": false
+    },
+    {
+      "table": "hprc_snv/data/interval_audit.tsv",
+      "rows": 23,
+      "observed_interval_endpoints": "NA",
+      "missing_to_zero_conversion": false
+    }
+  ],
+  "HPRC_null_scopes_reproduced": 23,
+  "HPRC_raw_input_hashes_unchanged": true,
+  "observed_HPRC_CIs_drawn": false,
+  "TCGA_SNV_ratio_CIs_retained": true,
+  "TCGA_CNA_ratio_CIs_retained": true
+}

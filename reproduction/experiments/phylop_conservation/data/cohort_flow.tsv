@@ -1,0 +1,19 @@
+step	label	coverage_threshold	n_irs
+retained_calls	Retained hg38 IR calls	NA	11768377
+representative_irs	Representative hg38 IR loci	NA	11433695
+neither_arm_contained_in_gene	Neither arm fully contained in any gene	NA	2216026
+one_arm_contained_in_gene	Only one arm fully contained in any gene	NA	5016364
+both_arms_in_any_genes	Both arms fully contained in any genes	NA	4201305
+both_arms_different_genes_only	Both arms genic, no shared containing gene	NA	4180831
+same_gene_irs	Both arms in the same gene; spacer explicitly verified	NA	20474
+same_intron_irs	Same annotated intron	NA	7611
+strict_nonexonic_irs	Same gene, zero overlap with all-isoform exon union	NA	4210
+same_gene_coverage_pass	same gene; each region passes	0.5	17304
+same_gene_coverage_pass	same gene; each region passes	0.8	16826
+same_gene_coverage_pass	same gene; each region passes	0.9	16523
+same_intron_coverage_pass	same intron; each region passes	0.5	6429
+same_intron_coverage_pass	same intron; each region passes	0.8	6203
+same_intron_coverage_pass	same intron; each region passes	0.9	6057
+strict_nonexonic_coverage_pass	strict nonexonic; each region passes	0.5	3511
+strict_nonexonic_coverage_pass	strict nonexonic; each region passes	0.8	3386
+strict_nonexonic_coverage_pass	strict nonexonic; each region passes	0.9	3312

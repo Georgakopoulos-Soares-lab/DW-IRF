@@ -1,0 +1,14 @@
+{
+  "observed_interval": "Not reported; observed values are point statistics",
+  "null_interval": "2.5th/97.5th percentiles of the 1000 retained circular-shift statistics; not CI for null mean",
+  "null_simulations_rerun": false,
+  "compute_script": "experiments/paper_intervals_20261017/scripts/recompute_hprc_intervals.py",
+  "input_sha256": {
+    "per_sample.tsv": "2d3bd18288005479b7e339a97485174584a3ecf14d7a2402f22f4a3419c10689",
+    "genomewide_null_iterations.tsv": "7645d4a69eb5f7daa5d35b295f743545fffb51bf3c9790cf8fdc283c400247a9",
+    "chromosome_null_iterations.tsv": "66dd7f942fecc52056c2305faa5e31ae822eafb447894b72943b5c2d83c26a3e"
+  },
+  "observed_interval_reported": false,
+  "missing_interval_representation": "NA in TSV; NaN in plots; missing endpoints are omitted, never replaced by zero",
+  "archived_observed_bootstrap_results": "experiments/paper_intervals_20261017/results/hprc_snv_observed_bootstrap_archived.tsv"
+}

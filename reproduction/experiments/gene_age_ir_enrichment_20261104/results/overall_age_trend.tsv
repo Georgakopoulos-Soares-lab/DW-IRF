@@ -1,0 +1,3 @@
+cohort	statistic	n_age_classes	rho	empirical_p_upper	empirical_p_two_sided	null_iterations	original_Claude_test_recovered
+protein_coding	Spearman broad-age index versus age-class observed/null-mean bp overlap	6	0.6	0.16683316683316685	0.3336663336663337	1000	False
+all_age_annotated	Spearman broad-age index versus age-class observed/null-mean bp overlap	6	0.6	0.18081918081918083	0.36163836163836166	1000	False

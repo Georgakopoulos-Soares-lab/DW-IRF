@@ -1,0 +1,16 @@
+{
+  "species": "bornean_orangutan",
+  "assembly": "mPonPyg2_v2.0_pri",
+  "catalogue": "${DWIRF_REPO_ROOT}/experiments/t2t_primate_dwirf_comparison_20260913/compact_results/bornean_orangutan/bornean_orangutan.all_arm1000_contained_filtered_compact.tsv.zst",
+  "catalogue_bytes": 2157718789,
+  "catalogue_sha256": "edbbecd6a1cb2d19912b84cfb75ae2631f8ea158f9ed643c30d036637ad1c5d6",
+  "archive_integrity_checked": true,
+  "expected_calls": 45997095,
+  "observed_calls": 45997095,
+  "chromosomes": 25,
+  "genome_bp": 3220935163,
+  "minimum_retained_arm_bp": 1000,
+  "invalid_coordinate_rows": 0,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

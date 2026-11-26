@@ -1,0 +1,5 @@
+cohort	orientation_group	paired_event_records	distinct_exact_coordinate_pairs	within_tumor_exact_geometry_duplicate_records	approximate_100bp_clusters	largest_cluster_records	top10_clusters_record_fraction	maximum_distinct_tumors_per_cluster	scope
+original	same_sign	31334	30637	16	7794	246	0.040945937320482545	244	paired events only; descriptive recurrence, not evidence for independent origins or mapping artifacts
+original	opposite_sign	372	322	16	245	24	0.25	24	paired events only; descriptive recurrence, not evidence for independent origins or mapping artifacts
+high_quality	same_sign	363	310	10	295	10	0.13774104683195593	10	paired events only; descriptive recurrence, not evidence for independent origins or mapping artifacts
+high_quality	opposite_sign	208	169	14	167	19	0.21153846153846154	19	paired events only; descriptive recurrence, not evidence for independent origins or mapping artifacts

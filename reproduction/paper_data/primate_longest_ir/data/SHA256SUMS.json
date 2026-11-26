@@ -1,0 +1,22 @@
+{
+  "arm_distribution.tsv": "994bbad0c818a8bdaee61aba2131f44f893b60b9f159fc062ebcef9a433449a9",
+  "catalogue_manifest.tsv": "fbcdd481e955a549efefe08e94aaefc49f04ec1c08e184871b14805758b98d1c",
+  "chromosome_sizes.tsv": "a63d49646858847747accacc1f2a4b4868aeb49480973463d913992a3ecfaff0",
+  "comparison_summary.tsv": "2395e07ecf592f5aaaef08c42388439177cc546559abcc148e8c23b2399e3e17",
+  "extra_flank_audit.json": "24ebb719cd8a2d40f733e7fbc21175b6b2793db556dc8cd1819e3fada3f50088",
+  "flank_anchors.tsv": "009f7edfd98fddfe26c477db19793a867e77d47df4a4d6e07a630b1983a66c6d",
+  "human_catalogue_manifest.tsv": "d298aaafafaa894cdbd40d18ae14b9c7a7b2ad5a5307fbc9192864cff92c3f38",
+  "human_censat_context.tsv": "06d1b06d764fb2d2c22a8fb494bc9733ee0520ee0ca0bb204bc4240360431a9c",
+  "human_chr9_catalogue_audit.json": "0499cfbf982abfeedeb5ad4d7687e5af2c9293c86cb304406dd7531019d82033",
+  "largest_ir_by_genome.tsv": "968928376fdd86fe3c467d43eac6f0436f0c7e8ffc1b71688d14a8290cb1a949",
+  "locus_regions.tsv": "55d83bcd979aa9bd52b3928c814a68da8813d15c465436cf181f3f3f73c2355e",
+  "mapped_arm_blocks.tsv": "d2163b7571afb223115f4f2d3739d36f3eac17abf1759e334e1e7a3af55e9d0b",
+  "mapping.sha256": "1dc473aea9a512916f52ad73149d732807f6792e815692aadd2434f0c33c888b",
+  "mapping_summary_audit.json": "c53f5613a9f4e20ed9b5435a4d7b03ebb2a4ecfc7d1c6608635f8991d9a6642c",
+  "matching_ir_calls.tsv": "3fee7bed1e3264704e9917a366cf9f74ee603059846717a166033c158d3fe0c9",
+  "orthologous_arm_brackets.tsv": "31b4c953a8be7914eafe304ce427b4747c06b6317dfe73f1b08c45789629ddd4",
+  "query_metadata.tsv": "ba87b5e608471ac72c7a54cbc843132573d6d837c642524357201837d3716dca",
+  "sequence_audit.json": "8f1ca4ad44102b0f8466baf30be880a1d55572855322c14072bc1ec0ace31ca2",
+  "terminal_anchor_regions.tsv": "4d46f95a4cee8cbdd890b6d90088c79b743fa33c82ed1985300107ba5631c046",
+  "validation.json": "7a3618c26c2d577276d6d461fbf216e15113afa1bfd348bbfd36d048d6614b80"
+}

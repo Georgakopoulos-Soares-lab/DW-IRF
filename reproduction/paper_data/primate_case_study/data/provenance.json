@@ -1,0 +1,9 @@
+{
+  "root": "${DWIRF_REPO_ROOT}",
+  "source_experiment": "${DWIRF_REPO_ROOT}/experiments/primate_sv_case_study_both_20261010",
+  "hprc_results": "${DWIRF_REPO_ROOT}/experiments/hprc_r2_pav_inversion_ir_broad_20261010/results",
+  "remote_source": "${DWIRF_REPO_ROOT}/experiments/primate_sv_case_study_both_20261010",
+  "coordinate_convention": "0-based half-open arms/blocks; human PAV endpoints are 0-based cuts",
+  "metrics": "Catalogue identity, pair-alignment identity, and human-to-block identity are distinct; labeled in plotting inputs.",
+  "no_new_irf_or_annotations": true
+}

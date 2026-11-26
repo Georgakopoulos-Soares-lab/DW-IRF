@@ -1,0 +1,5 @@
+cohort	pairs	any_arm_alu	exactly_one_arm_alu	both_arms_alu	same_subfamily_opposite_annotations	same_subfamily_opposite_majority
+≥200	627559	295602	47344	248258	53256	41721
+200–399	279433	239072	6497	232575	42636	41499
+400–999	117289	17833	14958	2875	1446	222
+≥1000	230837	38697	25889	12808	9174	0

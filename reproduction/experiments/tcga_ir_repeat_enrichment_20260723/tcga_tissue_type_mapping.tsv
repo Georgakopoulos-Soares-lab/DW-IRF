@@ -1,0 +1,34 @@
+code	tissue
+ACC	Adrenal Gland
+BLCA	Bladder
+BRCA	Breast
+CESC	Cervix
+CHOL	Biliary
+COAD	Colon
+DLBC	Lymphoid
+ESCA	Esophagus
+GBM	CNS
+HNSC	Head
+KICH	Kidney
+KIRC	Kidney
+KIRP	Kidney
+LAML	Myeloid
+LGG	CNS
+LIHC	Liver
+LUAD	Lung
+LUSC	Lung
+MESO	Mesothelium
+OV	Ovary
+PAAD	Pancreas
+PCPG	Adrenal Gland
+PRAD	Prostate
+READ	Colon
+SARC	Sarcoma
+SKCM	Skin
+STAD	Stomach
+TGCT	Testis
+THCA	Thyroid
+THYM	Thymus
+UCEC	Uterus
+UCS	Uterus
+UVM	Eye

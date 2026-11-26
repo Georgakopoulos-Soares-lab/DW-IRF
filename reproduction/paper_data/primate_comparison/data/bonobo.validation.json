@@ -1,0 +1,16 @@
+{
+  "species": "bonobo",
+  "assembly": "mPanPan1_v2.0_pri",
+  "catalogue": "${DWIRF_REPO_ROOT}/experiments/t2t_primate_dwirf_comparison_20260913/compact_results/bonobo/bonobo.all_arm1000_contained_filtered_compact.tsv",
+  "catalogue_bytes": 2871410987,
+  "catalogue_sha256": "085c2f2b99d44b0a960834ba2f43f180a0b8ec489b0de438e38d23ba1159acf1",
+  "archive_integrity_checked": false,
+  "expected_calls": 14506858,
+  "observed_calls": 14506858,
+  "chromosomes": 25,
+  "genome_bp": 3244508021,
+  "minimum_retained_arm_bp": 1000,
+  "invalid_coordinate_rows": 0,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

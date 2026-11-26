@@ -1,0 +1,99 @@
+source_species	target_species	side	source_arm_bp	mapped_query_fraction	uniquely_mapped_query_fraction	best_per_base_identity	matching_chromosome_count	matching_target_bp	top_chromosomes	alignment_count
+human	human	left	1729188	1.0	0.9710846940876295	1.0	1	1758372	chr1:100.0	47
+human	human	right	1728177	1.0	0.971067778358351	1.0	1	1728177	chr1:100.0	47
+chimpanzee	human	left	2000000	0.0141325	0.0	0.9744363822578797	2	141835	chr9:1.41;chr2:1.41	5
+chimpanzee	human	right	1988288	0.0	0.0	0	0	0		0
+bonobo	human	left	2000000	0.0287245	0.0	0.972314989599266	2	143930	chr9:2.87;chr2:2.87	10
+bonobo	human	right	1992682	0.013166175034451057	0.0	0.9686327991817252	2	131590	chr9:1.32;chr2:1.31	5
+gorilla	human	left	2000000	0.0	0.0	0	0	0		0
+gorilla	human	right	2005807	0.0	0.0	0	0	0		0
+sumatran_orangutan	human	left	1999999	0.0	0.0	0	0	0		0
+sumatran_orangutan	human	right	2013249	0.006579911377082517	0.0	0.8236989870037683	4	55261	chr11:0.66;chr6:0.66;chr1:0.53;chr22:0.42	8
+bornean_orangutan	human	left	1915283	0.007965402501875702	0.0	0.8150398536521626	1	15240	chr20:0.8	1
+bornean_orangutan	human	right	1911242	0.0037279423537155422	0.0	0.8139079333986288	1	7118	chr20:0.37	1
+siamang	human	left	1999928	0.013787996367869244	0.013787996367869244	0.8725021108922038	1	27015	chr3:1.38	1
+siamang	human	right	1991951	0.027085505617357054	0.027082493495070914	0.9164721121158543	2	50484	chr3:2.71;chr22:1.27	3
+human	chimpanzee	left	1729188	0.6891656661970821	0.0	0.8647898198395554	13	1355790	chr23_hap1_hsa22:24.05;chr17_hap1_hsa18:18.39;chr3_hap1_hsa4:16.55;chr10_hap1_hsa12:11.13;chr20_hap1_hsa19:8.13;chr22_hap1_hsa21:6.59;chr7_hap1_hsa8:5.94;chr18_hap1_hsa16:5.88;chr21_hap1_hsa20:5.23;chr8_hap1_hsa10:2.09	112
+human	chimpanzee	right	1728177	0.6668900234177402	0.0	0.8641874729230054	14	1390326	chr20_hap1_hsa19:19.77;chr23_hap1_hsa22:17.63;chr21_hap1_hsa20:17.45;chr17_hap1_hsa18:13.01;chr16_hap1_hsa15:9.44;chr7_hap1_hsa8:9.42;chr18_hap1_hsa16:9.39;chr3_hap1_hsa4:8.8;chr10_hap1_hsa12:6.35;chr22_hap1_hsa21:4.63	99
+chimpanzee	chimpanzee	left	2000000	1.0	1.0	1.0	1	2000000	chr20_hap1_hsa19:100.0	64
+chimpanzee	chimpanzee	right	1988288	1.0	0.949705475263141	1.0	1	2553111	chr20_hap1_hsa19:100.0	81
+bonobo	chimpanzee	left	2000000	0.2811755	0.0	0.8407352062646409	15	1219032	chr19_hap1_hsa17:11.17;chr13_hap1_hsa2b:8.12;chr7_hap1_hsa8:6.58;chr18_hap1_hsa16:5.35;chr21_hap1_hsa20:5.22;chr8_hap1_hsa10:4.17;chr5_hap1_hsa6:3.77;chr9_hap1_hsa11:3.28;chr20_hap1_hsa19:2.81;chr12_hap1_hsa2a:2.74	51
+bonobo	chimpanzee	right	1992682	0.25685583550210217	0.0	0.8242586800956649	13	996180	chr20_hap1_hsa19:7.24;chr11_hap1_hsa9:5.7;chr13_hap1_hsa2b:4.64;chr8_hap1_hsa10:4.56;chr19_hap1_hsa17:4.36;chr5_hap1_hsa6:3.35;chr21_hap1_hsa20:3.22;chr9_hap1_hsa11:3.15;chr23_hap1_hsa22:2.58;chr7_hap1_hsa8:1.88	53
+gorilla	chimpanzee	left	2000000	0.0	0.0	0	0	0		0
+gorilla	chimpanzee	right	2005807	0.0	0.0	0	0	0		0
+sumatran_orangutan	chimpanzee	left	1999999	0.0	0.0	0	0	0		0
+sumatran_orangutan	chimpanzee	right	2013249	0.0064433162514919914	0.0	0.8214225679505054	3	35592	chr7_hap1_hsa8:0.63;chr2_hap1_hsa3:0.54;chr8_hap1_hsa10:0.44	5
+bornean_orangutan	chimpanzee	left	1915283	0.0	0.0	0	0	0		0
+bornean_orangutan	chimpanzee	right	1911242	0.0030582207799954167	0.0	0.8095726495726497	1	5836	chr6_hap1_hsa7:0.31	1
+siamang	chimpanzee	left	1999928	0.013453984343436363	0.013453984343436363	0.8798397377526862	1	26048	chr2_hap1_hsa3:1.35	1
+siamang	chimpanzee	right	1991951	0.027082493495070914	0.027082493495070914	0.9273136815945101	1	29344	chr2_hap1_hsa3:2.71	2
+human	bonobo	left	1729188	0.767343978792358	0.0	0.8600513767082781	7	1555330	chr10_mat_hsa12:35.66;chr20_pat_hsa19:30.37;chr18_pat_hsa16:25.31;chr15_mat_hsa14:24.4;chr8_mat_hsa10:11.0;chr23_pat_hsa22:9.66;chr21_mat_hsa20:3.1	128
+human	bonobo	right	1728177	0.7311681615945589	0.0	0.860810876926216	7	1294791	chr18_pat_hsa16:42.88;chr10_mat_hsa12:28.48;chr15_mat_hsa14:13.1;chr8_mat_hsa10:12.92;chr20_pat_hsa19:10.15;chr23_pat_hsa22:8.24;chr21_mat_hsa20:1.53	142
+chimpanzee	bonobo	left	2000000	0.2832585	0.0	0.8268679069468006	10	1309949	chr6_mat_hsa7:8.39;chr12_mat_hsa2a:7.31;chr13_mat_hsa2b:4.93;chr7_pat_hsa8:2.67;chr19_pat_hsa17:2.59;chr16_pat_hsa15:1.85;chr8_mat_hsa10:1.34;chr21_mat_hsa20:1.32;chr22_pat_hsa21:1.28;chr23_pat_hsa22:1.26	49
+chimpanzee	bonobo	right	1988288	0.39252764187079536	0.0	0.8431271128651111	14	1943477	chr13_mat_hsa2b:9.93;chr21_mat_hsa20:8.85;chr8_mat_hsa10:8.64;chr6_mat_hsa7:8.59;chr20_pat_hsa19:6.95;chr5_pat_hsa6:5.78;chr12_mat_hsa2a:5.11;chr23_pat_hsa22:3.2;chr7_pat_hsa8:2.66;chr10_mat_hsa12:2.63	83
+bonobo	bonobo	left	2000000	1.0	1.0	1.0	1	2100825	chr20_pat_hsa19:100.0	46
+bonobo	bonobo	right	1992682	1.0	0.9247245671913532	1.0	2	2351040	chr20_pat_hsa19:100.0;chr10_mat_hsa12:2.51	72
+gorilla	bonobo	left	2000000	0.0	0.0	0	0	0		0
+gorilla	bonobo	right	2005807	0.0	0.0	0	0	0		0
+sumatran_orangutan	bonobo	left	1999999	0.0	0.0	0	0	0		0
+sumatran_orangutan	bonobo	right	2013249	0.005494104306024739	0.0	0.8164139796591011	4	34798	chr2_mat_hsa3:0.54;chr4_mat_hsa5:0.42;chr10_mat_hsa12:0.4;chr7_pat_hsa8:0.37	4
+bornean_orangutan	bonobo	left	1915283	0.0	0.0	0	0	0		0
+bornean_orangutan	bonobo	right	1911242	0.004577651600372951	0.0	0.8092077479876914	1	7045	chr6_mat_hsa7:0.46	2
+siamang	bonobo	left	1999928	0.013453984343436363	0.013453984343436363	0.8845308723357503	1	25894	chr2_mat_hsa3:1.35	1
+siamang	bonobo	right	1991951	0.027082493495070914	0.027082493495070914	0.9287125826904932	1	29315	chr2_mat_hsa3:2.71	2
+human	gorilla	left	1729188	0.7245481694298133	0.0	0.856763862751365	14	1251507	chr5_mat_hsa6:27.46;chrY_pat_hsaY:25.22;chr4_pat_hsa17x5:19.93;chr1_pat_hsa1:8.69;chr7_pat_hsa8:7.23;chrX_mat_hsaX:7.03;chr8_pat_hsa10:5.81;chr11_mat_hsa2b:4.53;chr9_pat_hsa11:3.61;chr10_mat_hsa12:3.46	121
+human	gorilla	right	1728177	0.6287654563161065	0.0	0.853013316947933	12	924262	chrY_pat_hsaY:28.54;chr4_pat_hsa17x5:18.57;chr5_mat_hsa6:14.4;chr7_pat_hsa8:12.13;chr18_pat_hsa16:4.49;chr1_pat_hsa1:4.16;chr2_pat_hsa3:3.34;chrX_mat_hsaX:3.05;chr3_pat_hsa4:1.7;chr8_pat_hsa10:1.62	92
+chimpanzee	gorilla	left	2000000	0.1979265	0.0	0.8298160845514426	16	701675	chr19_pat_hsa5x17:4.06;chr5_mat_hsa6:2.87;chrX_mat_hsaX:2.84;chr20_mat_hsa19:2.84;chr7_pat_hsa8:2.77;chr3_pat_hsa4:2.72;chr2_pat_hsa3:1.45;chr4_pat_hsa17x5:1.41;chr12_pat_hsa2a:1.41;chr11_mat_hsa2b:1.41	27
+chimpanzee	gorilla	right	1988288	0.3749059492387421	0.0	0.8254620337274737	17	868765	chrX_mat_hsaX:9.65;chr19_pat_hsa5x17:8.02;chr15_pat_hsa14:4.88;chr2_pat_hsa3:3.94;chr20_mat_hsa19:2.61;chr21_pat_hsa20:2.57;chr5_mat_hsa6:2.41;chrY_pat_hsaY:1.48;chr23_mat_hsa22:1.46;chr14_pat_hsa13:1.39	44
+bonobo	gorilla	left	2000000	0.291139	0.0	0.8335760638382331	13	781360	chrX_mat_hsaX:6.83;chr5_mat_hsa6:6.68;chr11_mat_hsa2b:4.6;chr4_pat_hsa17x5:4.22;chr3_pat_hsa4:4.15;chr7_pat_hsa8:4.13;chr19_pat_hsa5x17:3.85;chr12_pat_hsa2a:2.87;chr13_pat_hsa9:2.87;chr8_pat_hsa10:2.72	37
+bonobo	gorilla	right	1992682	0.34748544925883806	0.0	0.8241013993898098	16	1049026	chr10_mat_hsa12:6.83;chr19_pat_hsa5x17:5.8;chr5_mat_hsa6:5.69;chr11_mat_hsa2b:5.37;chr9_pat_hsa11:5.24;chr23_mat_hsa22:2.96;chr15_pat_hsa14:2.82;chr21_pat_hsa20:2.82;chr7_pat_hsa8:2.6;chr3_pat_hsa4:2.58	45
+gorilla	gorilla	left	2000000	1.0	1.0	1.0	1	3188653	chrY_pat_hsaY:100.0	90
+gorilla	gorilla	right	2005807	1.0	0.9721772832580602	1.0	1	4213736	chrY_pat_hsaY:100.0	109
+sumatran_orangutan	gorilla	left	1999999	0.0	0.0	0	0	0		0
+sumatran_orangutan	gorilla	right	2013249	0.08271753767169386	0.0	0.8141730448311807	4	116745	chr8_pat_hsa10:7.61;chr2_pat_hsa3:0.66;chr7_pat_hsa8:0.64;chr4_pat_hsa17x5:0.48	16
+bornean_orangutan	gorilla	left	1915283	0.0	0.0	0	0	0		0
+bornean_orangutan	gorilla	right	1911242	0.0	0.0	0	0	0		0
+siamang	gorilla	left	1999928	0.048900260409374736	0.048900260409374736	0.8886096978796008	2	129291	chr2_pat_hsa3:4.89;chr21_pat_hsa20:4.69	6
+siamang	gorilla	right	1991951	0.04602673459337102	0.04602472651184693	0.888327555167243	2	128581	chr21_pat_hsa20:4.6;chr2_pat_hsa3:4.6	5
+human	sumatran_orangutan	left	1729188	0.0	0.0	0	0	0		0
+human	sumatran_orangutan	right	1728177	0.0	0.0	0	0	0		0
+chimpanzee	sumatran_orangutan	left	2000000	0.0140725	0.0140725	0.9529910005293807	1	28221	chr13_hap1_hsa9:1.41	1
+chimpanzee	sumatran_orangutan	right	1988288	0.0	0.0	0	0	0		0
+bonobo	sumatran_orangutan	left	2000000	0.0287245	0.0287245	0.9526260864809818	1	28768	chr13_hap1_hsa9:2.87	2
+bonobo	sumatran_orangutan	right	1992682	0.013161658508482537	0.013161658508482537	0.9491204842065444	1	26282	chr13_hap1_hsa9:1.32	1
+gorilla	sumatran_orangutan	left	2000000	0.0	0.0	0	0	0		0
+gorilla	sumatran_orangutan	right	2005807	0.0	0.0	0	0	0		0
+sumatran_orangutan	sumatran_orangutan	left	1999999	1.0	0.9249999624999813	1.0	1	1999999	chr18_hap1_hsa16:100.0	87
+sumatran_orangutan	sumatran_orangutan	right	2013249	1.0	0.9006580904796178	1.0	1	2013249	chr18_hap1_hsa16:100.0	78
+bornean_orangutan	sumatran_orangutan	left	1915283	0.9630127767019286	0.0	0.9516808837284275	1	458512	chr3_hap1_hsa4:96.3	405
+bornean_orangutan	sumatran_orangutan	right	1911242	0.936412029455192	0.0	0.949156165932649	2	789525	chr3_hap1_hsa4:93.32;chr1_hap1_hsa1:1.35	310
+siamang	sumatran_orangutan	left	1999928	0.01365199147169298	0.01365199147169298	0.8719467061435973	1	27199	chr2_hap1_hsa3:1.37	1
+siamang	sumatran_orangutan	right	1991951	0.012858248019153081	0.012858248019153081	0.9248999692212989	1	25765	chr2_hap1_hsa3:1.29	1
+human	bornean_orangutan	left	1729188	0.0	0.0	0	0	0		0
+human	bornean_orangutan	right	1728177	0.0	0.0	0	0	0		0
+chimpanzee	bornean_orangutan	left	2000000	0.0140725	0.0140725	0.9478010397639455	1	28354	chr13_hap1_hsa9:1.41	1
+chimpanzee	bornean_orangutan	right	1988288	0.0	0.0	0	0	0		0
+bonobo	bornean_orangutan	left	2000000	0.0287245	0.0287245	0.9477995210723219	1	28901	chr13_hap1_hsa9:2.87	2
+bonobo	bornean_orangutan	right	1992682	0.013161658508482537	0.013161658508482537	0.9436853002070393	1	26415	chr13_hap1_hsa9:1.32	1
+gorilla	bornean_orangutan	left	2000000	0.0	0.0	0	0	0		0
+gorilla	bornean_orangutan	right	2005807	0.0	0.0	0	0	0		0
+sumatran_orangutan	bornean_orangutan	left	1999999	0.9979824989912495	0.0	0.9561886813505607	1	129179	chr18_hap1_hsa16:99.8	440
+sumatran_orangutan	bornean_orangutan	right	2013249	0.7658968165388385	0.0	0.900632915402182	1	531683	chr5_hap1_hsa6:76.59	201
+bornean_orangutan	bornean_orangutan	left	1915283	1.0	0.9738941973588238	1.0	1	1915283	chr3_hap1_hsa4:100.0	172
+bornean_orangutan	bornean_orangutan	right	1911242	1.0	1.0	1.0	1	1911242	chr3_hap1_hsa4:100.0	126
+siamang	bornean_orangutan	left	1999928	0.048900260409374736	0.048900260409374736	0.8292683321251024	1	49459	chr2_hap1_hsa3:4.89	2
+siamang	bornean_orangutan	right	1991951	0.046028240654514094	0.046028240654514094	0.8267538706033255	1	50471	chr2_hap1_hsa3:4.6	2
+human	siamang	left	1729188	0.0	0.0	0	0	0		0
+human	siamang	right	1728177	0.0	0.0	0	0	0		0
+chimpanzee	siamang	left	2000000	0.0140775	0.0140775	0.9222763661677689	1	28470	chr9_hap1:1.41	1
+chimpanzee	siamang	right	1988288	0.0	0.0	0	0	0		0
+bonobo	siamang	left	2000000	0.028722	0.028722	0.9152919581747454	1	28887	chr9_hap1:2.87	2
+bonobo	siamang	right	1992682	0.01316416768957616	0.01316416768957616	0.9088440940196371	1	26435	chr9_hap1:1.32	1
+gorilla	siamang	left	2000000	0.0	0.0	0	0	0		0
+gorilla	siamang	right	2005807	0.0	0.0	0	0	0		0
+sumatran_orangutan	siamang	left	1999999	0.0	0.0	0	0	0		0
+sumatran_orangutan	siamang	right	2013249	0.0	0.0	0	0	0		0
+bornean_orangutan	siamang	left	1915283	0.0	0.0	0	0	0		0
+bornean_orangutan	siamang	right	1911242	0.0	0.0	0	0	0		0
+siamang	siamang	left	1999928	1.0	0.4000144005184187	1.0	4	2637170	chr8_hap1:100.0;chr9_hap1:2.5;chr5_hap1:2.5;chr13_hap1:2.39	75
+siamang	siamang	right	1991951	1.0	0.7489898094882856	1.0	6	2914298	chr8_hap1:100.0;chr7_hap1:5.02;chr20_hap1:2.51;chr13_hap1:2.51;chr6_hap1:2.51;chr12_hap1:2.51	71

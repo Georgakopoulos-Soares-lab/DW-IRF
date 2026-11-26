@@ -1,0 +1,2 @@
+assembly	repeat_type	spacer_min_bp	included_chromosomes	total_chrom_size_bp	input_calls_all_spacers	retained_calls_spacer_ge1kb	removed_calls_spacer_lt1kb	total_arm_union_bp	total_arm_union_pct_genome
+T2T-CHM13v2.0/hs1	inverted_repeat	1000	chr1,chr2,chr3,chr4,chr5,chr6,chr7,chr8,chr9,chr10,chr11,chr12,chr13,chr14,chr15,chr16,chr17,chr18,chr19,chr20,chr21,chr22,chrX,chrY	3117275501	12883974	12882439	1535	474046946	15.207092

@@ -1,0 +1,8 @@
+species	n	broad	left	right	both	old_inverted	copy_inverted	inverted_without_copy	direct	multicopy	unresolved	losses
+all	90	44	36	27	21	14	8	9	0	2	80	0
+chimpanzee	15	9	8	7	6	5	3	3	0	0	12	0
+bonobo	15	9	8	7	6	3	3	1	0	0	12	0
+gorilla	15	10	8	7	6	2	2	1	0	0	13	0
+sumatran_orangutan	15	6	5	2	1	2	0	2	0	0	15	0
+bornean_orangutan	15	8	6	3	2	2	0	2	0	2	13	0
+siamang	15	2	1	1	0	0	0	0	0	0	15	0

@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="${REPO_ROOT:-${DWIRF_REPO_ROOT:-$PWD}}"
+SCRIPT_DIR="${SCRIPT_DIR:-${DWIRF_SOFTWARE_ROOT:-$REPO_ROOT/..}/algorithms/DW-IRF/tacc}"
+
+export DW_IRF_SCRATCH_ROOT="${DW_IRF_SCRATCH_ROOT:-${DWIRF_SCRATCH_ROOT:-$PWD/results/scratch}}"
+export DW_IRF_RUN_GROUP="${DW_IRF_RUN_GROUP:-experiments/t2t_mirror_repeat_full_genome_arm1k_20260831}"
+export DW_IRF_RUN_ROOT="$DW_IRF_SCRATCH_ROOT/$DW_IRF_RUN_GROUP"
+export DW_IRF_COPY_COMPACT_TO_WORK=0
+export DW_IRF_KEEP_BULKY_DIAGNOSTICS=0
+export DW_IRF_VERBOSE_SHARED_CACHE_AUDIT=0
+export DW_IRF_KEEP_RAW_STDOUT=0
+export DW_IRF_KEEP_ALIGNIN_CANDIDATES=0
+export DW_IRF_KEEP_ALIGNOUT_CALLS=0
+export DW_IRF_KEEP_SHARED_CACHE_SKIP_TSV=0
+export DW_IRF_KEEP_SHARED_CACHE_PUBLICATION_TSV=0
+export DW_IRF_LOG_TAIL_LINES=5000
+export DW_IRF_MAX_LOG_MB=25
+export DW_IRF_MIN_FREE_SCRATCH_GB="${DW_IRF_MIN_FREE_SCRATCH_GB:-200}"
+export DW_IRF_MAX_CONCURRENT_D="${DW_IRF_MAX_CONCURRENT_D:-32}"
+
+export OUTPUT_BASE="$DW_IRF_RUN_ROOT"
+export FULL_FASTA="${FULL_FASTA:-$REPO_ROOT/data/t2t_hs1/hs1.fa.gz}"
+export CHROM_FASTA_DIR="${CHROM_FASTA_DIR:-$REPO_ROOT/data/t2t_hs1/chromosomes}"
+export MODES=mirror
+export CHROMS="${CHROMS:-chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 chr20 chr21 chr22 chrX chrY}"
+export D_STEP="${D_STEP:-2000}"
+export NUM_BATCHES="${NUM_BATCHES:-128}"
+export RUN_PARALLELISM="${RUN_PARALLELISM:-32}"
+export MAX_ARRAY_RUNNING="${MAX_ARRAY_RUNNING:-4}"
+export W="${W:-1200}"
+export INTERVAL_SIZE="${INTERVAL_SIZE:-1200}"
+export TUPLE_INDEX="${TUPLE_INDEX:-3}"
+export MIN_REPORT_ARM="${MIN_REPORT_ARM:-1000}"
+export ARRAY_WALLTIME="${ARRAY_WALLTIME:-04:00:00}"
+export COLLECT_WALLTIME="${COLLECT_WALLTIME:-02:00:00}"
+export CPUS_PER_TASK="${CPUS_PER_TASK:-56}"
+export MEMORY="${MEMORY:-0}"
+export PARTITION="${PARTITION:-normal}"
+export ACCOUNT="${ACCOUNT:-}"
+export PYTHON="${PYTHON:-python3}"
+
+exec "$SCRIPT_DIR/submit_full_genome_chrom_arrays.sh"

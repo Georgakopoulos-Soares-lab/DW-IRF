@@ -1,0 +1,57 @@
+{
+  "seed": 20261108,
+  "bootstrap_replicates": 5000,
+  "bootstrap_unit": "whole autosomal chromosome; matched sets remain together",
+  "sedef": {
+    "minimum_arm_bp": 1000,
+    "minimum_gap_aware_identity_fraction": 0.9,
+    "chromosomes": "chr1-chr22",
+    "require_nonoverlapping_arms": true,
+    "orientation": "same strands = direct; opposite strands = inverted",
+    "outcome": "at least one IR-blind representative geometry from the existing strict approximate-allele table has one cut in each actual SEDEF arm",
+    "arm_membership": "closed interbase-cut intervals [BED start, BED end]",
+    "matching_exact_strata": [
+      "chromosome",
+      "any_satellite_bases",
+      "any_telomeric",
+      "any_pericentromeric",
+      "any_acrocentric"
+    ],
+    "maximum_arm_length_ratio": 1.25,
+    "maximum_spacer_plus_one_ratio": 1.5,
+    "maximum_identity_percentage_point_difference": 1.0,
+    "maximum_callable_fraction_difference": 0.1,
+    "callable_features": [
+      "mean_left_arm_callable_cut_fraction",
+      "mean_right_arm_callable_cut_fraction",
+      "mean_product_of_arm_callable_cut_fractions"
+    ],
+    "matching": "deterministic greedy one-to-one nearest matching without replacement; Euclidean distance in caliper-scaled features; all calipers enforced; fewest available candidates first; no outcome information",
+    "overlap_sensitivity": "greedy longest-pair representatives with >=80% reciprocal overlap in BOTH corresponding arms, within orientation, before repeating identical matching",
+    "common_support_warning": "fewer than 100 matched sets, fewer than 10 chromosomes, or fewer than 20 associated pairs across both orientations; no criteria relaxation"
+  },
+  "germline": {
+    "strict_existing_alleles": 886,
+    "strict_existing_paired_alleles": 428,
+    "edge_exclusion_bp": 10,
+    "mapping_choice": "freeze minimum-d mapping per original record before edge filtering; deterministic IR-ID tie break",
+    "locus_correspondence": "median of record-level best d within each approximate allele, then equal weight across alleles",
+    "edge_rule": "exclude if either cut is <=10 bp from either edge of its frozen mapped arm"
+  },
+  "tcga": {
+    "null_iterations": 200,
+    "status": "frozen before full-cohort read; explicitly approved bounded job 1130474",
+    "MAPQ_minimum_both_INFO_fields": 30,
+    "exclude_IMPRECISE_either_INFO": true,
+    "missing_or_nonscalar_MAPQ": "excluded only from high-quality subset",
+    "seed_base": 20260910,
+    "quality_rule_metadata": "tcga/frozen_quality_rule.json on TACC, copied to metadata on completion"
+  },
+  "synthetic": {
+    "additional_windows": [
+      600,
+      2400
+    ],
+    "scope": "only previously missed truth loci and their relevant existing D values; preserve full original background context"
+  }
+}

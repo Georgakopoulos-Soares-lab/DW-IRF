@@ -1,0 +1,13 @@
+{
+  "species": "human",
+  "assembly": "T2T-CHM13v2.0",
+  "source": "existing T2T-CHM13v2 DW-IRF catalogue and merged arm-union BEDs",
+  "human_dwirf_rerun": false,
+  "expected_calls": 12883974,
+  "observed_calls": 12883974,
+  "chromosomes": 24,
+  "genome_bp": 3117275501,
+  "arm_union_bp": 474577610,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

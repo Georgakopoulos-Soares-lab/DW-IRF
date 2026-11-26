@@ -1,0 +1,6 @@
+candidate_id	ir_id	chrom	raw_call_id	n_samples	n_confident_samples	large_clean_review	new_to_cross_species_scan
+C004	chr5:28139:D6000_LINE112	chr5	D6000_LINE112	122	121	1	0
+C022	chr2:33:D84000_LINE61	chr2	D84000_LINE61	49	45	1	0
+C034	chr14:39688:D6000_LINE445	chr14	D6000_LINE445	38	19	1	0
+C173	chr13:141310:D22000_LINE555	chr13	D22000_LINE555	28	0	1	1
+C187	chr7:3495:D62000_LINE458	chr7	D62000_LINE458	8	0	1	1

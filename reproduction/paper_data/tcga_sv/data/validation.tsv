@@ -1,0 +1,19 @@
+check	status	detail
+expected_unique_tumor_count	PASS	available=5387 recovered=5387; full metadata=5395
+all_available_callsets_mapped_once	PASS	mapped=6636
+equal_total_tumor_weight	PASS	max_abs_error=0.0; distribution={1: 4244, 2: 1038, 3: 104, 4: 1}
+same_aggregation_hierarchy_in_null	PASS	shared engine aggregation; complete_iterations=1000
+all_circular_null_statistics_complete	PASS	expected_iterations=1000
+ir_pairing_null_skipped_by_request	PASS	requested iterations=0
+breakpoint_pairs_remain_linked	PASS	deterministic smoke test
+intrachromosomal_separation_preserved	PASS	engine invariant and smoke test
+interchromosomal_chromosome_pairs_preserved	PASS	deterministic smoke test
+strand_and_alt_fields_unchanged	PASS	raw fields retained and smoke-tested
+same_ir_catalogue_pair_required	PASS	supporting_mappings=62867
+right_arm_reversed_in_homology	PASS	max_recalculation_error=0.0
+one_event_count_per_category	PASS	file_sum=378805, cohort_count=378805
+one_event_count_for_paired_despite_multiple_mappings	PASS	unique_events=31706, paired_count=31706, mappings=62867
+pairing_null_arms_fixed	PASS	partner indices change; coordinates do not
+random_seed_reproducibility	PASS	byte-identical repeated smoke outputs
+source_records_are_generic_bnd	PASS	{'BND': 2335956}
+exact_duplicate_policy_within_file_only	PASS	removed=0; no cross-callset deduplication

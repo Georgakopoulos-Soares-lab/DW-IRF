@@ -1,0 +1,5 @@
+method	background	truth_n	recovered_strict_n	dedup_scored_calls	extra_scored_calls_over_truth	dedup_calls_per_truth
+IRF original	chr21	192	192	274	82	1.4270833333333333
+IRF original	random	192	192	192	0	1.0
+DW-IRF	chr21	192	191	221	29	1.1510416666666667
+DW-IRF	random	192	189	189	0	0.984375

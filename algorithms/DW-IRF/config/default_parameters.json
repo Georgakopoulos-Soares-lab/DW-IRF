@@ -1,0 +1,31 @@
+{
+  "algorithm": "Distance-Windowed IRF",
+  "short_name": "DW-IRF",
+  "description": "Original IRF with reverse-complement tuple matches admitted only when tuple displacement d lies in [D-W, D+W]. DW-IRF now uses lagged distance-window history so active tuple storage scales with O(2W), not O(D+W).",
+  "defaults": {
+    "tuple_index": 3,
+    "tuple_index_meaning": "t7",
+    "interval_size": 1200,
+    "W": "defaults to interval_size when omitted",
+    "history_mode": "lagged_window"
+  },
+  "distance_window": {
+    "D": "Expected tuple displacement. For an inverted repeat with arm length A and spacer S, use D = A + S.",
+    "W": "Allowed uncertainty half-width. Tuple matches are kept only when current_position - historical_position is between D-W and D+W, inclusive. If W is omitted, W=interval_size."
+  },
+  "tuple_index": {
+    "0": "Process all IRF tuple sizes/t4,t5,t7 using lagged distance-window history.",
+    "1": "Process t4 only.",
+    "2": "Process t5 only.",
+    "3": "Process t7 only. This is the default."
+  },
+  "default_irf_args": ["2", "7", "7", "80", "10", "50", "-d", "-h", "-ngs", "-r0"],
+  "notes": [
+    "PI is 10, so Pindel=0.10. This is the default for curated chrY IR experiments because validated IR3 has indel_fraction around 0.093.",
+    "DW-IRF distance admissibility is controlled by D/W, not by original IRF MaxLoop. The inherited MaxLoop final report filter is disabled for DW-IRF.",
+    "DW-IRF defaults to an internal alignment buffer of 2000000. The legacy MaxLength argument can override it in historical runs.",
+    "The original IRF center accumulation, interval testing, narrowband alignment, reporting, and redundancy filtering are preserved.",
+    "The original Tuplemaxdistance guard is set logically to at least D+W for selected streams, but the allocated tuple history for DW streams is sized to the lagged active window.",
+    "For custom interval sizes that are not built into IRF, RNKP/delta are recomputed and frequent_center_ratio currently reuses the nearest built-in calibration; this should be recalibrated before treating custom intervals as final."
+  ]
+}

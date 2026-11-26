@@ -1,0 +1,29 @@
+evidence_id	manuscript_topic	analysis_scope
+E01	Algorithm and Supplementary Methods	Candidate seed centres, D grid 2 kb, nominal W=1.2 kb, retained arm threshold 1 kb in production.
+E02	Performance	Wall time by maximum D on one Y benchmark. Single-worker original IRF 350/400 kb timed out at 24 h. Fitted slopes describe these runs.
+E03	Synthetic validation	192 planted pairs per background. Native 7-mer intervals 300/600/1200/2400 bp, W=3000, original D grid, scored arms ≥500 bp in validation.
+E04	Curated validation / P1	Per-locus arm recovery from merged matches against annotated arms. Independent orientation-sensitive sequence comparison.
+E05	P1 case study	One chrY-bearing haplotype per individual. Fraction is conditional on conclusive classification.
+E06	Genome landscape	All nuclear chromosome lengths by assembly. Arms merged before counting. Median mean-arm length 1.77 kb and spacer ~34.6 Mb across calls.
+E07	Spacer sensitivity / chromosomes	Call counts after filter. Coverage is unique bp per chromosome. Landscape uses nonoverlapping 1-Mb bins.
+E08	Mirror comparator	Same T2T nuclear genome, 0.04624% MR-arm coverage. 1,558,650/1,558,650 successful D records.
+E09	Genic context / repeats	Unique merged arm bases, relative to native hs1 genomic base frequency. Haploid nuclear reference. Circular-shift intervals are null ranges.
+E10	Substrate geometry	12,883,974 calls. Ordered classifier. Same subfamily must cover ≥50% of each arm. Clustered representative loci are a different unit.
+E11	Alu length ascertainment	Alu fraction of each merged arm union divided by genomic Alu fraction. Shorter coordinate-derived arm. Chromosome bootstrap. External 627,559 distinct coordinate pairs from 627,791 rows.
+E12	Short Alu validation	Sampled up to 20 per clade × identity stratum. 118 J/S/Y plus one FRAM. Excluded coordinate-discordant rows.
+E13	L1 rank and covariates	Ordinal subfamily rank. Copy-level mean overlap balanced on chromosome, annotated length, divergence, CenSat and SD. ≥10-kb spacer and genomic restrictions available.
+E14	Independent orientation opportunities	Two separate frames, eligible repeat-copy pairs weighted by opportunities and historical selected ≥10-kb-spacer same-subfamily loci.
+E15	L1 length and contribution	Any overlap with 15 focal labels among 12,153,448 locus80 reps. Full-arm lengths, summed length, distinct coordinates and unique union give different summaries.
+E16	L1 sequence validation	Pipeline-validated fraction in two fixed, focal-subfamily-assigned frames. Unresolved alignments were retained, with up to eight sampled pairs per nonempty stratum.
+E17	Somatic mutation events	Event overlap versus fraction of reference bp. No clean SNV/indel breakdown in compact coordinate summaries.
+E18	CNA categories and length	Segments on native hg38. Linked sample/chromosome shifts. Any includes both subsets. Middle excludes same-IR events. Figure 3C instead shows any, exactly one, both inclusive.
+E19	CNA offsets	Same-IR paired CNA boundaries. d is minimum absolute difference of normalized positions over compatible mappings with reversed right-arm coordinate.
+E20	Somatic paired SVs	2,335,956 PASS linked events from 5,387 evaluable tumors. Callset/chromosome linked null and tumor weighting. Offset conditional on opposite arms.
+E21	Somatic SV quality	5,364 tumors with any high-quality event. Matched 200-shift sensitivity baseline 67.16× overall, 405.63× same sign. Original 1,000-shift analysis remains separate.
+E22	Germline PAV	231 callsets/individuals, strict autosomal both-confident PASS inversions ≥50 bp. Individual means vs linked shifts constrained by callable cuts. Approximate alleles collapse repeated records.
+E23	Germline correspondence	Observed paired events conditional on an IR match and minimum normalized offset. Null ~3.973 paired matches/iteration. Equal-allele estimate uses 428 approximate alleles, 422 after exclusion.
+E24	Matched orientation control	Eligible high-identity SEDEF pairs, both arms ≥1 kb. No eligible direct comparison for any of 45 associated inverted pairs.
+E25	HPRC SNVs and IR geometry	SNVs in 230 individuals, not the 231 PAV callsets. F/G use unique IR call IDs across all compatible event mappings in separate builds.
+E26	Comparative survey	Each assembly's nuclear bp and retained-call arm union. Harmonized summaries of historical search profiles. Ape production throttle and upper search limits can differ.
+E27	Primate selected architecture	Selected illustrated loci and a separate 15-locus by six-species comparison. Orthology and orientation criteria are documented in the analysis evidence.
+E28	Historical phyloP and gene age	Scored hg38 bases and intragenic representative loci for phyloP. CHM13v2 coding gene-body overlaps relative to shifted mask for gene ages.

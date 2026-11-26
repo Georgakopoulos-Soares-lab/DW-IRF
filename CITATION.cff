@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: Distance-Windowed Inverted Repeats Finder (DW-IRF)
+message: Cite this software, the associated manuscript and the versioned catalogue deposit when using their results. The reserved catalogue DOI is 10.5281/zenodo.24568340.
+abstract: Distance-windowed search for approximate inverted repeats in genomic FASTA sequences.
+type: software
+authors:
+  - family-names: Patil
+    given-names: Archit
+  - family-names: Nayak
+    given-names: Akshatha
+  - family-names: Georgakopoulos-Soares
+    given-names: Ilias
+references:
+  - type: article
+    title: "Inverted Repeat Structure of the Human Genome: The X-Chromosome Contains a Preponderance of Large, Highly Homologous Inverted Repeats That Contain Testes Genes"
+    authors:
+      - family-names: Warburton
+        given-names: Peter E.
+      - family-names: Giordano
+        given-names: Joti
+      - family-names: Cheung
+        given-names: Fanny
+      - family-names: Gelfand
+        given-names: Yevgeniy
+      - family-names: Benson
+        given-names: Gary
+    journal: Genome Research
+    year: 2004
+    volume: 14
+    start: 1861
+    end: 1869
+    doi: 10.1101/gr.2542904

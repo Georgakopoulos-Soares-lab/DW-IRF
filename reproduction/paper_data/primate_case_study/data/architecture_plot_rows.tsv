@@ -1,0 +1,36 @@
+candidate_id	species	orthology_status	chrom	blocks_relative_bp_json	identity_pct	identity_metric	display_note
+C022	human	reference	chr2	"[[0, 82694, ""+""], [165634, 248269, ""-""]]"	99.1592	IRF	Catalogue IR
+C022	chimpanzee	strong_flank_inference	chr12_hap1_hsa2a	"[[0, 81949, ""+""], [158698, 240203, ""-""]]"	98.56	pair	Validated homologous blocks
+C022	bonobo	strong_flank_inference	chr12_mat_hsa2a	"[[0, 81547, ""+""], [158090, 240127, ""-""]]"	98.98	pair	Validated homologous blocks
+C022	gorilla	moderate_flank_inference	chr12_pat_hsa2a	"[[0, 82485, ""-""], [1641242, 1715432, ""-""]]"	95.94	pair	Validated homologous blocks
+C022	sumatran_orangutan	strong_flank_inference	chr12_hap1_hsa2a	"[[0, 50661, ""+""], [366966, 417692, ""+""], [812037, 863483, ""-""]]"	99.17–99.55	pair	Validated homologous blocks
+C022	bornean_orangutan	strong_flank_inference	chr12_hap1_hsa2a	"[[0, 50704, ""+""], [613137, 664809, ""-""]]"	97.93	pair	Validated homologous blocks
+C022	siamang	moderate_flank_inference	chr14_hap1	[]			Paired architecture unresolved
+C034	human	reference	chr14	"[[0, 7191, ""+""], [11865, 19050, ""-""]]"	99.8887	IRF	Catalogue IR
+C034	chimpanzee	strong_flank_inference	chr15_hap1_hsa14	"[[0, 11108, ""+""], [11221, 22337, ""-""]]"	99.8381	IRF	Catalogue IR; arm-homology supported
+C034	bonobo	strong_flank_inference	chr15_mat_hsa14	"[[0, 11243, ""+""], [11377, 22614, ""-""]]"	99.9466	IRF	Catalogue IR; arm-homology supported
+C034	gorilla	strong_flank_inference	chr15_pat_hsa14	"[[0, 8829, ""+""], [11303, 20127, ""-""]]"	99.8981	IRF	Catalogue IR; arm-homology supported
+C034	sumatran_orangutan	moderate_flank_inference	chr15_hap1_hsa14	"[[0, 7746, ""+""], [8255, 16001, ""-""]]"	99.9871	IRF	Catalogue IR; arm-homology supported
+C034	bornean_orangutan	moderate_flank_inference	chr15_hap1_hsa14	"[[0, 7719, ""+""], [8232, 15949, ""-""]]"	99.8834	IRF	Catalogue IR; arm-homology supported
+C034	siamang	moderate_flank_inference	chr9_hap1	"[[0, 8188, ""+""], [12224, 20410, ""-""]]"	99.7803	IRF	Catalogue IR; arm-homology supported
+C187	human	reference	chr7	"[[0, 10673, ""+""], [66137, 76847, ""-""]]"	99.1231	IRF	Catalogue IR
+C187	chimpanzee	strong_flank_inference	chr6_hap1_hsa7	"[[0, 10688, ""-""]]"	98.57049425394749	H:block	One detected block; human-arm coverage 100%
+C187	bonobo	strong_flank_inference	chr6_mat_hsa7	"[[0, 10697, ""-""]]"	98.60825705212031	H:block	One detected block; human-arm coverage 100%
+C187	gorilla	strong_flank_inference	chr6_mat_hsa7	"[[0, 10675, ""-""]]"	98.23199251637044	H:block	One detected block; human-arm coverage 100%
+C187	sumatran_orangutan	strong_flank_inference	chr6_hap1_hsa7	"[[0, 10714, ""-""]]"	95.26506359669483	H:block	One detected block; human-arm coverage 100%
+C187	bornean_orangutan	strong_flank_inference	chr6_hap1_hsa7	"[[0, 10707, ""-""]]"	95.34516398773576	H:block	One detected block; human-arm coverage 100%
+C187	siamang	moderate_flank_inference	chr6_hap1	"[[0, 10653, ""-""]]"	95.49356223175965	H:block	One detected block; human-arm coverage 100%
+C173	human	reference	chr13	"[[0, 6141, ""+""], [22621, 28756, ""-""]]"	98.5842	IRF	Catalogue IR
+C173	chimpanzee	strong_flank_inference	chr14_hap1_hsa13	"[[0, 6141, ""+""], [22560, 28706, ""-""]]"	97.5788	IRF	Catalogue IR; arm-homology supported
+C173	bonobo	strong_flank_inference	chr14_pat_hsa13	"[[0, 6128, ""+""]]"	97.24800521087771	H:block	One detected block; human-arm coverage 100%
+C173	gorilla	strong_flank_inference	chr14_pat_hsa13	"[[0, 6155, ""+""], [22631, 28806, ""-""]]"	96.7982	IRF	Catalogue IR; arm-homology supported
+C173	sumatran_orangutan	strong_flank_inference	chr14_hap1_hsa13	[]			Copy architecture unresolved
+C173	bornean_orangutan	strong_flank_inference	chr14_hap1_hsa13	[]			Copy architecture unresolved
+C173	siamang	strong_flank_inference	chr15_hap1	[]			Copy architecture unresolved
+C004	human	reference	chr5	"[[0, 5954, ""+""], [12253, 18202, ""-""]]"	96.9205	IRF	Catalogue IR
+C004	chimpanzee	strong_flank_inference	chr4_hap1_hsa5	"[[0, 5953, ""+""], [12240, 18186, ""-""]]"	96.5858	IRF	Catalogue IR; arm-homology supported
+C004	bonobo	strong_flank_inference	chr4_mat_hsa5	"[[0, 5932, ""+""], [12222, 18147, ""-""]]"	96.6583	IRF	Catalogue IR; arm-homology supported
+C004	gorilla	strong_flank_inference	chr19_pat_hsa5x17	"[[0, 5937, ""+""], [12244, 18182, ""-""]]"	99.2257	IRF	Catalogue IR; arm-homology supported
+C004	sumatran_orangutan	strong_flank_inference	chr4_hap1_hsa5	[]			Copy architecture unresolved
+C004	bornean_orangutan	strong_flank_inference	chr4_hap1_hsa5	"[[0, 4531, ""+""]]"	88.95933537385221	H:block	One detected block; human-arm coverage 77%
+C004	siamang	strong_flank_inference	chr18_hap1	"[[0, 4648, ""+""]]"	90.94218415417559	H:block	One detected block; human-arm coverage 78%

@@ -1,0 +1,15 @@
+check	status	details
+incremental_extraction_manifest	PASS	rows=231 unique_samples=231 statuses={'previously_completed': 3, 'completed': 228} all_sources_deleted=True
+primary_event_identity	PASS	rows=4738 unique_event_ids=4738
+primary_sample_count	PASS	unique_samples=231 expected=231
+primary_filters	PASS	all records are PASS, non-reference, >=50 bp, and chr1-22
+event_spans	PASS	span_mismatches=0
+size_bin_counts	PASS	observed={'10kb_99999bp': 1618, '50_999bp': 100, '1kb_9999bp': 622, '100kb_999999bp': 2273, 'ge_1Mb': 125} expected={'50_999bp': 100, '1kb_9999bp': 622, '10kb_99999bp': 1618, '100kb_999999bp': 2273, 'ge_1Mb': 125}
+same_ir_mapping_identity	PASS	mapping_rows=2678 unique_events=2571 missing_event_references=0
+same_ir_arm_geometry	PASS	invalid_opposite_arm_mappings=0
+homologous_offset_recalculation	PASS	recalculation_mismatches=0
+one_event_level_minimum_d	PASS	events_with_nonunique_minimum_marker=0
+null_iteration_coverage	PASS	rows=49000 unique_iterations=1000 range=1-1000
+null_homology_event_trace	PASS	rows=3973 unique_iteration_event_pairs=3973
+homology_aggregate_recalculation	PASS	rows=28 failed_recalculations=0
+per_sample_output_coverage	PASS	output_samples=231 primary_samples=231

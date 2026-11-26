@@ -1,0 +1,16 @@
+{
+  "species": "siamang",
+  "assembly": "mSymSyn1_v2.1_pri",
+  "catalogue": "${DWIRF_REPO_ROOT}/experiments/t2t_primate_dwirf_comparison_20260913/compact_results/siamang/siamang.all_arm1000_contained_filtered_compact.tsv.zst",
+  "catalogue_bytes": 1184026856,
+  "catalogue_sha256": "7eae4fa39c5f0f89c0cef77628b8d03dfeb7901af4c0a2849c92bffa01b33c7c",
+  "archive_integrity_checked": true,
+  "expected_calls": 29002315,
+  "observed_calls": 29002315,
+  "chromosomes": 26,
+  "genome_bp": 3262887708,
+  "minimum_retained_arm_bp": 1000,
+  "invalid_coordinate_rows": 0,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

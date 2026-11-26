@@ -1,0 +1,12 @@
+{
+  "replicates": 5000,
+  "seed_base": 20261017,
+  "observed_interval": "Patient-block percentile bootstrap of the unchanged pooled estimator; CNA keeps all original aliquot records within each patient block.",
+  "null_interval": "No spatial null was added; expected genomic IR coverage remains fixed.",
+  "ratio_interval": "Observed patient-bootstrap interval divided by the fixed circular-null mean; does not combine null-reference spread with sampling uncertainty.",
+  "pairing_null_used": false,
+  "confidence_level": 0.95,
+  "interval_coverage": "pointwise, not simultaneous across strata",
+  "compute_script": "experiments/paper_intervals_20261017/scripts/bootstrap_tcga.py",
+  "n_patients": 8942
+}

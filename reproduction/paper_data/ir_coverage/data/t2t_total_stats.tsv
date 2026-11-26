@@ -1,0 +1,9 @@
+metric	value
+total_input_ir_rows_read	12883974
+original_ir_calls	12883974
+filtered_ir_calls	12883974
+raw_arm_intervals	25767948
+raw_arm_bp	75303813253
+merged_arm_intervals	78146
+merged_arm_bp	474577610
+bp_collapsed_by_merging	74829235643

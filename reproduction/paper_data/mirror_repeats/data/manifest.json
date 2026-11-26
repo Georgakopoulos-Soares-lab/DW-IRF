@@ -1,0 +1,52 @@
+{
+  "chrom_sizes": "${DWIRF_REPO_ROOT}/experiments/mirror_sweep_completeness_audit_20261107/repair/outputs/chrom.sizes.tsv",
+  "chromosomes": [
+    "chr1",
+    "chr2",
+    "chr3",
+    "chr4",
+    "chr5",
+    "chr6",
+    "chr7",
+    "chr8",
+    "chr9",
+    "chr10",
+    "chr11",
+    "chr12",
+    "chr13",
+    "chr14",
+    "chr15",
+    "chr16",
+    "chr17",
+    "chr18",
+    "chr19",
+    "chr20",
+    "chr21",
+    "chr22",
+    "chrX",
+    "chrY"
+  ],
+  "mirror_root": "${DWIRF_REPO_ROOT}/experiments/mirror_sweep_completeness_audit_20261107/repair/outputs/catalogue/mirror",
+  "out_dir": "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis",
+  "plots": [
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/plots/t2t_mirror_arm_length_vs_spacer_dotplot.pdf",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/plots/t2t_mirror_arm_length_vs_spacer_dotplot.png",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/plots/t2t_mirror_arm_union_coverage_by_chrom.pdf",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/plots/t2t_mirror_arm_union_coverage_by_chrom.png",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/plots/t2t_mirror_arm_union_coverage_total.pdf",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/plots/t2t_mirror_arm_union_coverage_total.png"
+  ],
+  "tables": [
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/t2t_mirror_arm_length_vs_spacer_points.tsv",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/t2t_mirror_arm_union_coverage_by_chrom.tsv",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/t2t_mirror_arm_union_coverage_total.tsv",
+    "${DWIRF_REPO_ROOT}/experiments/t2t_non_inverted_repeat_sweeps_20260831/tacc_mirror_outputs/analysis/t2t_mirror_geometry_summary.tsv"
+  ],
+  "completion_status": "COMPLETE",
+  "completion_certificate": "${DWIRF_REPO_ROOT}/paper_data/mirror_repeats/data/sweep_completion_certificate.json",
+  "completed_D_values": 1558650,
+  "expected_D_values": 1558650,
+  "repair_job_id": null,
+  "repair_execution_id": "mirror-five-D-local-20261107",
+  "canonical_mirror_root": "${DWIRF_WORK_ROOT}/t2t_mirror_repeat_full_genome_arm1k_20260831/mirror"
+}

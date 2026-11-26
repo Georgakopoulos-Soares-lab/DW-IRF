@@ -1,0 +1,5 @@
+age_group	orientation	opportunities	sampled	supported	design_weighted_sequence_support	n_catalogue_checked	n_catalogue_coordinate_supported
+HS/PA2–6	direct	1069876	192	170	0.9074636044270552	0	0
+HS/PA2–6	inverted	1069404	192	166	0.8836652822506743	166	163
+PA7–16	direct	652845	288	67	0.4320155435057325	0	0
+PA7–16	inverted	651905	288	77	0.5183690491712749	77	65

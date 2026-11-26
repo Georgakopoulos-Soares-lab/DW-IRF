@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-06T15:15:00.308813+00:00",
+  "fig3C": "All 54 records from supplied breakpoint_genomewide plus 18 same-IR records from paired_genomewide; no new bins, interpolation, smoothing or plots.",
+  "fig3F": "Combine ++/-- and +-/ -+ by pooling original per-callset integer counts before the existing aggregation hierarchy. Original 1000 stored circular-shift iterations recovered exactly at integer count level.",
+  "confidence_intervals": "Full central 95% circular-null ranges; 5000 whole-tumor bootstrap CI on enrichment, conditional on fixed combined null mean. No CI for observed percentages.",
+  "original_files_unchanged": true,
+  "data_only": true,
+  "new_figures": 0,
+  "new_IR_scans": 0,
+  "new_enrichment_permutations": 0
+}

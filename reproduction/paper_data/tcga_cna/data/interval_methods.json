@@ -1,0 +1,16 @@
+{
+  "replicates": 5000,
+  "seed_base": 20261017,
+  "null_interval": "2.5/97.5 percentiles of circular-shift statistics (CNA only); not a CI for the null mean.",
+  "ratio_interval": "Patient-block bootstrap endpoints divided by the fixed circular-null mean; CIs are attached only to enrichment ratios.",
+  "cna_median": "Original 0.01-bin median retained for observed point and each null draw.",
+  "pairing_null_used": false,
+  "confidence_level": 0.95,
+  "interval_coverage": "pointwise, not simultaneous across strata",
+  "compute_script": "experiments/paper_intervals_20261017/scripts/bootstrap_tcga.py",
+  "n_patients": 8529,
+  "n_aliquots": 10722,
+  "null_trace_note": "All plotted all-CNA strata have 1000 complete circular shifts. Affected secondary loss-specific boundary cells use 999 complete draws; see null_trace_completeness.json.",
+  "observed_display": "Fixed measured event fractions/offsets; no observed percentage confidence intervals.",
+  "null_display": "All 1000 primary circular-shift draws, with central 95% null reference interval; not a CI for the null mean."
+}

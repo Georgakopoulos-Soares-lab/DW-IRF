@@ -1,0 +1,8 @@
+species	assembly_chromosome	human_synteny	mapping_basis	note
+human	chr1	HSA1	direct human chromosome	Call lies near the middle of chromosome 1.
+chimpanzee	chr20_hap1_hsa19	HSA19	T2T Primates _hsa19 chromosome suffix	Call spans subtelomeric regions near opposite chromosome ends.
+bonobo	chr20_pat_hsa19	HSA19	T2T Primates _hsa19 chromosome suffix	Call spans subtelomeric regions near opposite chromosome ends.
+gorilla	chrY_pat_hsaY	HSA-Y	T2T Primates _hsaY chromosome suffix	Call lies in the distal portion of chromosome Y.
+sumatran_orangutan	chr18_hap1_hsa16	HSA16	T2T Primates _hsa16 chromosome suffix	Call lies in the chromosome interior.
+bornean_orangutan	chr3_hap1_hsa4	HSA4	T2T Primates _hsa4 chromosome suffix	Call lies in the chromosome interior.
+siamang	chr8_hap1	left arm: HSA14; right arm: HSA2q	position on the published SSY8 human-synteny ideogram	The call joins repeat arms near opposite telomeres of a rearranged mosaic chromosome.

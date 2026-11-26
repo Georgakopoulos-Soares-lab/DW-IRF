@@ -1,0 +1,9 @@
+{
+  "chromosome": "chr9",
+  "canonical_source": "experiments/t2t_full_genome_sweep/data/chr9/tables/all_arm1000_contained_filtered_compact.tsv",
+  "canonical_rows": 318873,
+  "prior_remote_source": "${DWIRF_WORK_ROOT}/contained_chr1_chr9_mask_chr9_20260717/dup_cache_only/chr9/tables/all_arm1000_contained_filtered_compact.tsv",
+  "prior_rows": 308731,
+  "sha256": "25bf890f5a78cc413dfaa433f031f1316457feac7bc33d6b5cd073d0d7680495",
+  "action": "Reused canonical repository catalogue and rescanned human locally; staged identical canonical chr9 file on Vista. Other six species scans unchanged."
+}

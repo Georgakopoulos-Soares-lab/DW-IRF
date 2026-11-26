@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "full_null_draws": 9000,
+  "metrics": [
+    {
+      "metric": "any_arm_breakpoint",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "both_breakpoints_in_arms",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "exactly_one_breakpoint_in_arm",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "fraction_d_le_0.05",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "fraction_d_le_0.10",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "fraction_d_le_0.20",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "median_d_homology",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "same_ir_paired_arm_breakpoint",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    },
+    {
+      "metric": "single_arm_breakpoint_outside_same_ir",
+      "draws": 1000,
+      "mean_and_percentiles_reproduced": true
+    }
+  ],
+  "observed_percentage_CIs": false,
+  "ratio_CIs_retained": true,
+  "null_model": "circular_shift_null",
+  "legacy_original_primary_null_file_unchanged": true,
+  "current_breakpoint_categories": [
+    {
+      "metric": "any_arm_breakpoint",
+      "null_draws": 1000,
+      "ratio_bootstrap_replicates": 5000,
+      "observed_interval": "NA"
+    },
+    {
+      "metric": "both_breakpoints_in_arms_without_same_ir_pair",
+      "null_draws": 1000,
+      "ratio_bootstrap_replicates": 5000,
+      "observed_interval": "NA"
+    },
+    {
+      "metric": "same_ir_paired_arm_breakpoint",
+      "null_draws": 1000,
+      "ratio_bootstrap_replicates": 5000,
+      "observed_interval": "NA"
+    }
+  ],
+  "new_category_validation": "breakpoint_category_validation.json"
+}

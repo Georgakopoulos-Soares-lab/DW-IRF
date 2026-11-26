@@ -1,0 +1,978 @@
+[
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "10Mb_50Mb",
+      "",
+      "right_outer",
+      "50_100kb"
+    ],
+    "field": "null_mean",
+    "old": "0.1266752517620554",
+    "new": "0.12667541178280384",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "10Mb_50Mb",
+      "",
+      "right_outer",
+      "50_100kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.1256285349572904",
+    "new": "0.12562828268558368",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "0_1kb"
+    ],
+    "field": "null_mean",
+    "old": "0.020792974390068508",
+    "new": "0.020792799528908317",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "0_1kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.01987921474776675",
+    "new": "0.019878326185342274",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "0_1kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.02178814302300784",
+    "new": "0.021788735397957486",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "0_1kb"
+    ],
+    "field": "p_empirical",
+    "old": "0.3046953046953047",
+    "new": "0.305",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "10_50kb"
+    ],
+    "field": "null_mean",
+    "old": "0.3753894915487057",
+    "new": "0.3753938522556864",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "10_50kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.3721417908679478",
+    "new": "0.3721530459919911",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "10_50kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.378801270051892",
+    "new": "0.37880245480179137",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "1_10kb"
+    ],
+    "field": "null_mean",
+    "old": "0.24465023337442482",
+    "new": "0.24464385718325024",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "1_10kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.24750669383693102",
+    "new": "0.24749484633793806",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "1_10kb"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "50_100kb"
+    ],
+    "field": "null_mean",
+    "old": "0.12076745844276668",
+    "new": "0.12077116331553214",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "50_100kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.11855703386015212",
+    "new": "0.1185579224225766",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "50_100kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.12303657322939128",
+    "new": "0.1230368694168661",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "inside_arm"
+    ],
+    "field": "null_mean",
+    "old": "0.09512844668643834",
+    "new": "0.09512940421880545",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "inside_arm"
+    ],
+    "field": "null_p97_5",
+    "old": "0.09706744781176693",
+    "new": "0.0970683363741914",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_inner",
+      "inside_arm"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "0_1kb"
+    ],
+    "field": "null_mean",
+    "old": "0.020795606771916813",
+    "new": "0.020795396728387292",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "0_1kb"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "10_50kb"
+    ],
+    "field": "null_mean",
+    "old": "0.37536731998619316",
+    "new": "0.3753727425978218",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "10_50kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.37209321612207663",
+    "new": "0.37210565599601925",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "1_10kb"
+    ],
+    "field": "null_mean",
+    "old": "0.2446065031820142",
+    "new": "0.24459909996483217",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "1_10kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.24179501457242375",
+    "new": "0.2417944221974741",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "50_100kb"
+    ],
+    "field": "null_mean",
+    "old": "0.12083975188162181",
+    "new": "0.12084352912019193",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "50_100kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.11864055872805251",
+    "new": "0.11865211003957066",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "inside_arm"
+    ],
+    "field": "null_mean",
+    "old": "0.09512844668643834",
+    "new": "0.09512940421880545",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "inside_arm"
+    ],
+    "field": "null_p97_5",
+    "old": "0.09706744781176693",
+    "new": "0.0970683363741914",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "left_outer",
+      "inside_arm"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "0_1kb"
+    ],
+    "field": "null_mean",
+    "old": "0.021195773201288147",
+    "new": "0.02119567379146083",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "0_1kb"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "10_50kb"
+    ],
+    "field": "null_mean",
+    "old": "0.37859998052180965",
+    "new": "0.3786048446854554",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "10_50kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.3753406155960477",
+    "new": "0.37535187072009096",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "10_50kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.38207029121152525",
+    "new": "0.3820705873990001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "1_10kb"
+    ],
+    "field": "null_mean",
+    "old": "0.2454329588632444",
+    "new": "0.24542621905368636",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "1_10kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.24250616069947634",
+    "new": "0.2425058645120015",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "1_10kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.24816956140558727",
+    "new": "0.24812454090941402",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "50_100kb"
+    ],
+    "field": "null_mean",
+    "old": "0.12485361479852236",
+    "new": "0.1248563802055262",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "50_100kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.1226331658886809",
+    "new": "0.12264471720019904",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "inside_arm"
+    ],
+    "field": "null_mean",
+    "old": "0.08614870605801886",
+    "new": "0.08614567936180138",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "inside_arm"
+    ],
+    "field": "null_p2_5",
+    "old": "0.0842235741534962",
+    "new": "0.08422327796602137",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "inside_arm"
+    ],
+    "field": "null_p97_5",
+    "old": "0.08807519607610834",
+    "new": "0.08806305238964054",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_inner",
+      "inside_arm"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "0_1kb"
+    ],
+    "field": "null_mean",
+    "old": "0.021197993986984846",
+    "new": "0.021197606866872068",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "0_1kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.02027077458948416",
+    "new": "0.020270478402009337",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "0_1kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.022202805487761535",
+    "new": "0.02220339786271118",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "0_1kb"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "10_50kb"
+    ],
+    "field": "null_mean",
+    "old": "0.3787230522640641",
+    "new": "0.3787264386866314",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "10_50kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.3754099234651565",
+    "new": "0.3754342108380921",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "10_50kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.3822012060753974",
+    "new": "0.38220209463782195",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "1_10kb"
+    ],
+    "field": "null_mean",
+    "old": "0.24531081851571604",
+    "new": "0.24530583470706224",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "1_10kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.2425055683245267",
+    "new": "0.24250467976210222",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "1_10kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.2482767812714736",
+    "new": "0.2482536786484373",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "1_10kb"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "50_100kb"
+    ],
+    "field": "null_mean",
+    "old": "0.12484865135858401",
+    "new": "0.12485160088411047",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "50_100kb"
+    ],
+    "field": "null_p2_5",
+    "old": "0.12260947089069497",
+    "new": "0.12263227732625642",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "50_100kb"
+    ],
+    "field": "null_p97_5",
+    "old": "0.12707657038599152",
+    "new": "0.12707686657346634",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "inside_arm"
+    ],
+    "field": "null_mean",
+    "old": "0.08614870605801886",
+    "new": "0.08614567936180138",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "inside_arm"
+    ],
+    "field": "null_p2_5",
+    "old": "0.0842235741534962",
+    "new": "0.08422327796602137",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "inside_arm"
+    ],
+    "field": "null_p97_5",
+    "old": "0.08807519607610834",
+    "new": "0.08806305238964054",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  },
+  {
+    "table": "boundary_distance.tsv",
+    "key": [
+      "",
+      "circular_shift_null",
+      "loss",
+      "gt_50Mb",
+      "",
+      "right_outer",
+      "inside_arm"
+    ],
+    "field": "p_empirical",
+    "old": "0.000999000999000999",
+    "new": "0.001",
+    "reason": "Excluded an incomplete secondary circular-shift iteration"
+  }
+]

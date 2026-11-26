@@ -1,0 +1,16 @@
+{
+  "mirror_retained_calls": 26186,
+  "mirror_arm_union_bp": 1441458,
+  "genome_bp": 3117275501,
+  "mirror_arm_coverage_percent": 0.046240956230451574,
+  "IR_arm_union_bp": 474577610,
+  "IR_to_mirror_coverage_ratio": 329.23443485692957,
+  "IR_to_mirror_call_ratio": 492.0176430153517,
+  "expected_D_values": 1558650,
+  "successful_D_values": 1558650,
+  "missing_D_values": 0,
+  "failed_D_values": 0,
+  "job_id": null,
+  "repair_execution_id": "mirror-five-D-local-20261107",
+  "additional_raw_repair_calls": 0
+}

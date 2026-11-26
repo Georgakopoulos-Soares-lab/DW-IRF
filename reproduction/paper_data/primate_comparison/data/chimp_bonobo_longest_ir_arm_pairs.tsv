@@ -1,0 +1,5 @@
+chimp_arm	bonobo_arm	chimp_coverage_fraction	bonobo_coverage_fraction	reciprocal_coverage_min	best_alignment_bp	best_alignment_identity	best_alignment_strand	best_alignment_mapq	n_alignments
+left	left	0.984999	0.662317	0.662317	71081	0.710992	+	59	135
+left	right	0.989727	0.286099	0.286099	148222	0.766539	-	25	110
+right	left	0.933491	0.761223	0.761223	53513	0.740250	-	30	303
+right	right	0.971225	0.325533	0.325533	101094	0.813757	+	52	122

@@ -1,0 +1,15 @@
+{
+  "reference": "T2T-CHM13v2.0/hs1",
+  "variant_source": "HPRC Release 2 per-sample PAV CHM13v2 VCF",
+  "variant_filter": "FILTER=PASS; INFO/SVTYPE=INV; non-reference GT; SVLEN >= 50 bp; chr1-22; no confidence-region exclusion",
+  "null_domain": "whole-autosome",
+  "breakpoints": "b1=VCF POS; b2=VCF POS+SVLEN; both are 0-based cut coordinates",
+  "ir_source": "DW-IRF CHM13v2 long inverted-repeat catalogue; actual pairs retained",
+  "ir_membership": "closed cut-coordinate interval [BED start, BED end] for each arm",
+  "homology_event_rule": "minimum d across all supporting actual catalogue IRs",
+  "null": "independent linked-event circular offsets within sample/chromosome; preserve span; reject wrap; endpoints constrained to explicit null_domain",
+  "null_caution": "Whole-autosome spatial baseline does not model local callability or duplicate-region ascertainment; not directly interchangeable with the original sample-confident null",
+  "iterations": 1000,
+  "seed": 20260912,
+  "pairing_null": "not run"
+}

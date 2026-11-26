@@ -1,0 +1,16 @@
+{
+  "species": "chimpanzee",
+  "assembly": "mPanTro3_v2.0_pri",
+  "catalogue": "${DWIRF_REPO_ROOT}/experiments/t2t_primate_dwirf_comparison_20260913/compact_results/chimpanzee/chimpanzee.all_arm1000_contained_filtered_compact.tsv",
+  "catalogue_bytes": 2736728931,
+  "catalogue_sha256": "6862574e95a50a9ecc39b1a3f10ee7146250218e2eb9e4ce1e44954646813629",
+  "archive_integrity_checked": false,
+  "expected_calls": 13704444,
+  "observed_calls": 13704444,
+  "chromosomes": 25,
+  "genome_bp": 3177739762,
+  "minimum_retained_arm_bp": 1000,
+  "invalid_coordinate_rows": 0,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

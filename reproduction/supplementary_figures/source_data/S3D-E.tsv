@@ -1,0 +1,6 @@
+cohort	n_records	observed_fraction	expected_fraction	fold	aggregation	null
+HPRC PAV confident	4738.0	0.5398724086440523	0.0008351437152454	646.442520956281	individual mean	confidence-restricted linked shifts
+HPRC PAV all PASS	14928.0	0.5322503714671099	0.0020711967843059804	256.9772102294264	individual mean	whole-autosome linked placements
+HPRC Sniffles2	11464.0	0.07902239379166463	0.0007512199283388024	105.19208930786684	individual mean	non-wrapping links
+GA4K merged	1013.0	0.12240868706811452	0.0011964461994076999	102.31023102310232	record frequency	linked shifts
+Jung simple	45.0	0.08888888888888889	0.0007111111111111111	125.0	record frequency	linked shifts

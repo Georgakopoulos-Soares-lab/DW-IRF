@@ -1,0 +1,141 @@
+{
+  "coordinates": "0-based half-open",
+  "queries": 768,
+  "query_bases": 48945793,
+  "queries_with_N": 0,
+  "arms": [
+    {
+      "species": "human",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_hs1/chromosomes/chr1.hs1.fa",
+      "chromosome_length": 248387328,
+      "arm_start": 121843946,
+      "arm_end": 123573134,
+      "arm_sequence_sha256": "ce41eaab57d4eb48fff3335da9e3863ccb3b441c3f59a0e93b96ce1f7b329a3e"
+    },
+    {
+      "species": "human",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_hs1/chromosomes/chr1.hs1.fa",
+      "chromosome_length": 248387328,
+      "arm_start": 124130516,
+      "arm_end": 125858693,
+      "arm_sequence_sha256": "18b984b08627f18823b217409707018ac50a8803d16b6a7ad3223cfd2aab01c8"
+    },
+    {
+      "species": "chimpanzee",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/chimpanzee/chromosomes/chr20_hap1_hsa19.fa",
+      "chromosome_length": 68087067,
+      "arm_start": 136110,
+      "arm_end": 2136110,
+      "arm_sequence_sha256": "1c4fa26cbdbb120287aa66437235f464fc0ed91cb27154d29e58a737ada15c29"
+    },
+    {
+      "species": "chimpanzee",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/chimpanzee/chromosomes/chr20_hap1_hsa19.fa",
+      "chromosome_length": 68087067,
+      "arm_start": 61907527,
+      "arm_end": 63895815,
+      "arm_sequence_sha256": "5ec4a89619baabe2ea104ac8ae3f4781c64ca141203ec23a07f5c7336d1cec76"
+    },
+    {
+      "species": "bonobo",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/bonobo/chromosomes/chr20_pat_hsa19.fa",
+      "chromosome_length": 70721293,
+      "arm_start": 1788334,
+      "arm_end": 3788334,
+      "arm_sequence_sha256": "e7f3246e53a7f957de2a1fed822d3497547b6188b5dd5b6c51e022a48552158b"
+    },
+    {
+      "species": "bonobo",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/bonobo/chromosomes/chr20_pat_hsa19.fa",
+      "chromosome_length": 70721293,
+      "arm_start": 68194722,
+      "arm_end": 70187404,
+      "arm_sequence_sha256": "4ed8e50d4ce8edda9d4a846fd8b1dbe203fef1beb28b57e38ba5361cf740cedd"
+    },
+    {
+      "species": "gorilla",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/gorilla/chromosomes/chrY_pat_hsaY.fa",
+      "chromosome_length": 67405748,
+      "arm_start": 55028962,
+      "arm_end": 57028962,
+      "arm_sequence_sha256": "f9973427ace427e4062acaff69bc291e128145f16ea0f7f50cd3ef9bad3872b6"
+    },
+    {
+      "species": "gorilla",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/gorilla/chromosomes/chrY_pat_hsaY.fa",
+      "chromosome_length": 67405748,
+      "arm_start": 59453300,
+      "arm_end": 61459107,
+      "arm_sequence_sha256": "f3d49f53c24ba13cecdd0c09b36bab90f76cd70d428fc91697f58fe60108d693"
+    },
+    {
+      "species": "sumatran_orangutan",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/sumatran_orangutan/chromosomes/chr18_hap1_hsa16.fa",
+      "chromosome_length": 89553113,
+      "arm_start": 36668010,
+      "arm_end": 38668009,
+      "arm_sequence_sha256": "a418537862a1fe751401b765294d856e8fb2dda5a173aab1c9eb51ade43ac708"
+    },
+    {
+      "species": "sumatran_orangutan",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/sumatran_orangutan/chromosomes/chr18_hap1_hsa16.fa",
+      "chromosome_length": 89553113,
+      "arm_start": 39402129,
+      "arm_end": 41415378,
+      "arm_sequence_sha256": "5fe5fd42fdc7da7b6cb60631b16b65e2afb65bade77f129d8bc3c2235884ac25"
+    },
+    {
+      "species": "bornean_orangutan",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/bornean_orangutan/chromosomes/chr3_hap1_hsa4.fa",
+      "chromosome_length": 203829688,
+      "arm_start": 72355639,
+      "arm_end": 74270922,
+      "arm_sequence_sha256": "e791d3219029e42246ba1978a127b0b1f12c1326b1a1ca44ad4aa26cf889e21d"
+    },
+    {
+      "species": "bornean_orangutan",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/bornean_orangutan/chromosomes/chr3_hap1_hsa4.fa",
+      "chromosome_length": 203829688,
+      "arm_start": 76462000,
+      "arm_end": 78373242,
+      "arm_sequence_sha256": "b715a84d7215a528c68d7a0b6a4a46e3e3ff839a4e49683bdbf7b4433118458c"
+    },
+    {
+      "species": "siamang",
+      "side": "left",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/siamang/chromosomes/chr8_hap1.fa",
+      "chromosome_length": 153293009,
+      "arm_start": 8352167,
+      "arm_end": 10352095,
+      "arm_sequence_sha256": "849af1fcaf96129bf37b7d2a3d15739484baf47788ca6bf06cbb984042f2e894"
+    },
+    {
+      "species": "siamang",
+      "side": "right",
+      "fasta": "${DWIRF_REPO_ROOT}/data/t2t_primates_primary/siamang/chromosomes/chr8_hap1.fa",
+      "chromosome_length": 153293009,
+      "arm_start": 148498078,
+      "arm_end": 150490029,
+      "arm_sequence_sha256": "01dcb1106430602477ce36fe930b83ec7f50e25d658de006110462e2aa168c4a"
+    }
+  ],
+  "initial_queries": 707,
+  "initial_query_bases": 42845793,
+  "additional_flanks": {
+    "added_queries": 61,
+    "added_bases": 6100000,
+    "total_queries": 768
+  }
+}

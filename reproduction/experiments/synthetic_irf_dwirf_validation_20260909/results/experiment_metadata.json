@@ -1,0 +1,48 @@
+{
+  "args": {
+    "dwirf_timeout_seconds": 180,
+    "dwirf_window": 3000,
+    "flank_bp": 5000,
+    "human_fasta": "${DWIRF_REPO_ROOT}/data/raw/chr21.hg38.fa.gz",
+    "insert_gc": 0.42,
+    "interval_size": 1200,
+    "irf_timeout_seconds": 900,
+    "keep_raw_outputs": true,
+    "min_scored_arm": 500,
+    "replicates_per_condition": 3,
+    "seed": 20260909,
+    "skip_run": true
+  },
+  "design": [
+    {
+      "background": "random",
+      "fasta": "${DWIRF_REPO_ROOT}/experiments/synthetic_irf_dwirf_validation_20260909/inputs/random.synthetic_ir_validation.fa",
+      "final_length_bp": 12628791,
+      "flank_bp": 5000,
+      "gc": 0.42,
+      "insert_gc": 0.42,
+      "length_bp": 12727400,
+      "replicates_per_condition": 3,
+      "seed": 20260909,
+      "source": "iid_random_dna",
+      "truth": "${DWIRF_REPO_ROOT}/experiments/synthetic_irf_dwirf_validation_20260909/inputs/random.truth.tsv",
+      "truth_rows": 192
+    },
+    {
+      "background": "chr21",
+      "fasta": "${DWIRF_REPO_ROOT}/experiments/synthetic_irf_dwirf_validation_20260909/inputs/chr21.synthetic_ir_validation.fa",
+      "final_length_bp": 12628802,
+      "flank_bp": 5000,
+      "insert_gc": 0.42,
+      "length_bp": 12727400,
+      "replicates_per_condition": 3,
+      "seed": 20260909,
+      "source": "${DWIRF_REPO_ROOT}/data/raw/chr21.hg38.fa.gz",
+      "source_chrom": "chr21",
+      "source_end_0based": 31727400,
+      "source_start_0based": 19000000,
+      "truth": "${DWIRF_REPO_ROOT}/experiments/synthetic_irf_dwirf_validation_20260909/inputs/chr21.truth.tsv",
+      "truth_rows": 192
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+cohort	cohort_label	region	coverage_threshold	n_irs	mean_phyloP	weighting
+same_gene	Same gene	IR arms	0.5	17304	0.0313665056778847	equal weight per IR; arm mean weighted by scored bases across both arms
+same_gene	Same gene	Spacer	0.5	17304	0.109252427552346	equal weight per IR; arm mean weighted by scored bases across both arms
+same_intron	Same intron	IR arms	0.5	6429	0.0290489935152827	equal weight per IR; arm mean weighted by scored bases across both arms
+same_intron	Same intron	Spacer	0.5	6429	0.0985759708309385	equal weight per IR; arm mean weighted by scored bases across both arms
+strict_nonexonic	Strict non-exonic	IR arms	0.5	3511	0.0302810783865036	equal weight per IR; arm mean weighted by scored bases across both arms
+strict_nonexonic	Strict non-exonic	Spacer	0.5	3511	0.0945428798427884	equal weight per IR; arm mean weighted by scored bases across both arms

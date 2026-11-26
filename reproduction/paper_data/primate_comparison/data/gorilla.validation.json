@@ -1,0 +1,16 @@
+{
+  "species": "gorilla",
+  "assembly": "mGorGor1_v2.0_pri",
+  "catalogue": "${DWIRF_REPO_ROOT}/experiments/t2t_primate_dwirf_comparison_20260913/compact_results/gorilla/gorilla.all_arm1000_contained_filtered_compact.tsv.zst",
+  "catalogue_bytes": 1818330325,
+  "catalogue_sha256": "28e43450a27ebc98317a480bc5858dea891ce75b2ec1a8460b97eadecfe0a7e0",
+  "archive_integrity_checked": true,
+  "expected_calls": 41713769,
+  "observed_calls": 41713769,
+  "chromosomes": 25,
+  "genome_bp": 3545834224,
+  "minimum_retained_arm_bp": 1000,
+  "invalid_coordinate_rows": 0,
+  "arm_union_excludes_spacers": true,
+  "overlapping_arm_bases_counted_once": true
+}

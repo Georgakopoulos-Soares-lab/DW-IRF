@@ -1,0 +1,12 @@
+metric	observed	published_or_expected
+source_pairs	627791	627791.0
+coordinate_duplicate_pairs	232	0.0
+deduplicated_pairs	627559	NA
+invalid_coordinates	0	0.0
+opposite_strand_pairs	627559	NA
+length_mismatch_records	7	NA
+first_recorded_arm_lt1kb	395333	395079.0
+shorter_coordinate_arm_lt1kb	396789	NA
+arm_union_bp	366020460	365728379.0
+uncorrected_source_start_union_bp	365726920	365728379.0
+primary_genome_bp	3117275501	NA

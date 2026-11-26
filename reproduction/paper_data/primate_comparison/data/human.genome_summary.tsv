@@ -1,0 +1,2 @@
+species	assembly	genome_bp	N_IRs	IRs_per_Gb	arm_union_bp	arm_coverage_fraction	arm_coverage_percent	median_arm_bp
+human	T2T-CHM13v2.0	3117275501	12883974	4133088.0109463898	474577610	0.1522411509177674	15.22411509177674	1770.5

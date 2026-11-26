@@ -1,0 +1,3 @@
+background	n	recovered	fraction	method	configuration
+chr21	192	192	1.0	DW-IRF	native 7-mer intervals 300/600/1200/2400 bp; W=3000; original D sweep
+random	192	192	1.0	DW-IRF	native 7-mer intervals 300/600/1200/2400 bp; W=3000; original D sweep

@@ -1,0 +1,5 @@
+cohort	test	statistic	p_value	n_genes	p_value_report
+protein_coding	Kruskal-Wallis gene-body length by broad age	1878.169692976321	0.0	18933	<1e-300
+protein_coding	Spearman age index versus log10 gene-body length	-0.2256777883470397	3.3416867106885987e-217	18933	3.34e-217
+all_age_annotated	Kruskal-Wallis gene-body length by broad age	2049.747320141328	0.0	19381	<1e-300
+all_age_annotated	Spearman age index versus log10 gene-body length	-0.2451599185261645	3.3725253593112075e-263	19381	3.37e-263

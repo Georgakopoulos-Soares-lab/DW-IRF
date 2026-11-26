@@ -1,0 +1,36 @@
+class_column	primary_class	metric	n	median	mean	bootstrap_p025_median	bootstrap_p975_median
+primary_class_t50	Asymmetric repeat-associated	mean_arm_len	2211	1416.0	1714.426277702397	1394.7375	1426.5
+primary_class_t50	Asymmetric repeat-associated	spacer_len	2211	30911453.0	47301328.378561735	30908020.725	30915385.0
+primary_class_t50	Asymmetric repeat-associated	identity	2211	81.1791	82.32568620533696	81.06102249999999	81.2621
+primary_class_t50	Asymmetric repeat-associated	indel_pct	2211	9.4218	9.00280104025328	9.1401225	9.7361
+primary_class_t50	Asymmetric repeat-associated	distance_to_centromere_bp	2211	40311159.0	41112404.07191316	39111451.0	40907089.0
+primary_class_t50	Composite repeat	mean_arm_len	8850944	1721.0	2191.439139768594	1717.5	1727.5
+primary_class_t50	Composite repeat	spacer_len	8850944	43847002.5	52929175.15707692	43611958.1	44042465.85
+primary_class_t50	Composite repeat	identity	8850944	88.4716	88.59614706561243	88.45304750000001	88.49322875
+primary_class_t50	Composite repeat	indel_pct	8850944	2.4845	2.7051300632113366	2.4845	2.5023050000000002
+primary_class_t50	Composite repeat	distance_to_centromere_bp	8850944	31366482.0	36076328.960847564	31210059.1125	31532136.8875
+primary_class_t50	Inverted segmental duplication	mean_arm_len	7575	3551.0	10176.592343234324	3454.2125	3675.55
+primary_class_t50	Inverted segmental duplication	spacer_len	7575	4054952.0	18517806.46138614	3897826.0	4283956.175
+primary_class_t50	Inverted segmental duplication	identity	7575	92.964	92.64112757755775	92.7951	93.143495
+primary_class_t50	Inverted segmental duplication	indel_pct	7575	2.1122	2.497583933993399	2.0586	2.1681
+primary_class_t50	Inverted segmental duplication	distance_to_centromere_bp	7575	21601242.0	28607984.550363038	21081972.275	21898538.8
+primary_class_t50	Other/unclassified	mean_arm_len	1320	1537.25	2227.8935606060604	1526.0	1550.0
+primary_class_t50	Other/unclassified	spacer_len	1320	17923721.5	41351752.59090909	15320130.15	23437356.35
+primary_class_t50	Other/unclassified	identity	1320	84.37299999999999	84.42667037878789	83.610095	84.91438875
+primary_class_t50	Other/unclassified	indel_pct	1320	6.0794	6.770444924242425	5.864649999999999	6.3014
+primary_class_t50	Other/unclassified	distance_to_centromere_bp	1320	29729106.5	37190577.66439394	28489177.4625	30821266.0
+primary_class_t50	Repeat-poor	mean_arm_len	390	1518.0	2055.601282051282	1419.5	1689.5
+primary_class_t50	Repeat-poor	spacer_len	390	9419442.5	28723477.276923075	3371052.6125	11105735.6375
+primary_class_t50	Repeat-poor	identity	390	83.67905	84.8117087179487	83.3896075	85.77185
+primary_class_t50	Repeat-poor	indel_pct	390	4.4824	4.720343589743591	4.29759	4.6112725
+primary_class_t50	Repeat-poor	distance_to_centromere_bp	390	31829414.5	38002343.374358974	28443139.4625	34454394.875
+primary_class_t50	Same-subfamily TE-dominated	mean_arm_len	2096140	1660.0	2158.459169473413	1656.0	1665.0
+primary_class_t50	Same-subfamily TE-dominated	spacer_len	2096140	43094366.0	52318835.219313115	42998421.15	43490491.225
+primary_class_t50	Same-subfamily TE-dominated	identity	2096140	91.1154	90.32874571135517	91.08191000000001	91.16772875
+primary_class_t50	Same-subfamily TE-dominated	indel_pct	2096140	1.9467	2.4021799999045865	1.9261475	1.9465625
+primary_class_t50	Same-subfamily TE-dominated	distance_to_centromere_bp	2096140	31171160.5	35929647.168168634	31070786.975	31344284.5375
+primary_class_t50	Satellite-dominated	mean_arm_len	1925394	2654.5	7087.665241503817	2650.5	2672.2625
+primary_class_t50	Satellite-dominated	spacer_len	1925394	2664508.0	4099840.3599850214	2661094.525	2693034.9625
+primary_class_t50	Satellite-dominated	identity	1925394	80.2804	81.85482257122437	80.2657	80.29164375
+primary_class_t50	Satellite-dominated	indel_pct	1925394	5.2576	5.23371186235129	5.2514475	5.2632
+primary_class_t50	Satellite-dominated	distance_to_centromere_bp	1925394	3069121.0	5593916.711668884	3060358.1125	3093668.5875

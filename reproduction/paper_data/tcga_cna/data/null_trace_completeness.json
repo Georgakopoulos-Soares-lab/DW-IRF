@@ -1,0 +1,431 @@
+{
+  "plotted_all_CNA_intervals_have_1000_complete_iterations": true,
+  "malformed_source_rows": [
+    {
+      "chrom": "chr18",
+      "line": 360341
+    }
+  ],
+  "incomplete_secondary_cells": [
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "10Mb_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "50_100kb",
+      "iteration": "missing",
+      "expected_total": 10524,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "0_1kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "10_50kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "1_10kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "50_100kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "inside_arm",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "0_1kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "10_50kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "1_10kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "50_100kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "inside_arm",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "0_1kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "10_50kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "1_10kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "50_100kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "inside_arm",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "0_1kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "10_50kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "1_10kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "50_100kb",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "chr18",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "inside_arm",
+      "iteration": "missing",
+      "expected_total": 4998,
+      "available_total": "missing"
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "10Mb_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "50_100kb",
+      "iteration": 1000,
+      "expected_total": 396398,
+      "available_total": 385874
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "0_1kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "10_50kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "1_10kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "50_100kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_inner",
+      "distance_bin": "inside_arm",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "0_1kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "10_50kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "1_10kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "50_100kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "left_outer",
+      "distance_bin": "inside_arm",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "0_1kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "10_50kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "1_10kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "50_100kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_inner",
+      "distance_bin": "inside_arm",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "0_1kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "10_50kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "1_10kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "50_100kb",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    },
+    {
+      "scope": "genomewide",
+      "cna_type": "loss",
+      "length_stratum": "gt_50Mb",
+      "boundary_type": "right_outer",
+      "distance_bin": "inside_arm",
+      "iteration": 1000,
+      "expected_total": 84406,
+      "available_total": 79408
+    }
+  ]
+}

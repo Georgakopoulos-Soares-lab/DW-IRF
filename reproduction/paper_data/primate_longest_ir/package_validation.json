@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "figure_pairs": 10,
+  "figures": [
+    {
+      "figure": "bonobo_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "bornean_orangutan_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "chimpanzee_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "gorilla_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "human_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "native_longest_ir_architectures",
+      "pixels": [
+        4168,
+        1953
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "orthologous_neighbourhoods",
+      "pixels": [
+        2560,
+        2907
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "seven_by_seven_distribution",
+      "pixels": [
+        5023,
+        2923
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "siamang_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "figure": "sumatran_orangutan_longest_ir_distribution",
+      "pixels": [
+        5049,
+        2418
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "data_checksums_verified": 20,
+  "comparisons": 49,
+  "arm_comparisons": 98,
+  "catalogue_rows": 200711753,
+  "native_source_calls_verified": 7,
+  "query_tiles_verified": 14,
+  "query_count": 768,
+  "query_bases": 48945793,
+  "queries_with_N": 0,
+  "orthology_and_homology_separate": true,
+  "absence_not_inferred": true
+}

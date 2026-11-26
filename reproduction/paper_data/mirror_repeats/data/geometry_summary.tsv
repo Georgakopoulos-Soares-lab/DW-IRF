@@ -1,0 +1,2 @@
+assembly	repeat_type	retained_calls	mean_arm_len_min	mean_arm_len_median	mean_arm_len_max	spacer_len_min	spacer_len_median	spacer_len_max	identity_min	identity_median	identity_max
+T2T-CHM13v2	mirror	26186	1000.5	1246.0	7974.5	0.0	31605743.5	244352171.0	78.0883	80.3667	94.1343

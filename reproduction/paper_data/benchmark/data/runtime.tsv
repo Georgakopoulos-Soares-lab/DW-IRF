@@ -1,0 +1,17 @@
+method	mode	max_spacer_bp	max_spacer_kb	runtime_hours	peak_rss_gb	output_rows	timeout	source
+DW-IRF	parallel8	50000	50.0	0.24118577924039628	2.1005859375	7084	False	linear_runtime_summary
+DW-IRF	parallel8	100000	100.0	0.40395217809412215	2.21484375	22372	False	linear_runtime_summary
+DW-IRF	parallel8	150000	150.0	0.5399796505769093	2.232421875	47677	False	linear_runtime_summary
+DW-IRF	parallel8	200000	200.0	0.6435100499126646	2.408203125	82364	False	parallelizability_parallel8_substitute
+DW-IRF	parallel8	250000	250.0	0.9219487031963136	2.252990234375	135601	False	linear_runtime_summary
+DW-IRF	parallel8	300000	300.0	1.2167181809080971	2.25	203602	False	linear_runtime_summary
+DW-IRF	parallel8	350000	350.0	1.5763632082939147	2.25	281071	False	linear_runtime_summary
+DW-IRF	parallel8	400000	400.0	1.9106663574112785	2.2939453125	355038	False	linear_runtime_summary
+IRF original	single_run	50000	50.0	0.368701382610533	0.298828125	0	False	linear_runtime_summary
+IRF original	single_run	100000	100.0	0.756032915910085	0.333984375	0	False	linear_runtime_summary
+IRF original	single_run	150000	150.0	1.4978898040453592	0.3515625	0	False	linear_runtime_summary
+IRF original	single_run	200000	200.0	3.2946831297874453	0.3955078125	0	False	linear_runtime_summary
+IRF original	single_run	250000	250.0	7.596179950038592	0.4658203125	0	False	linear_runtime_summary
+IRF original	single_run	300000	300.0	16.295123897128637	0.5009765625	0	False	linear_runtime_summary
+IRF original	single_run	350000	350.0	24.0	0.5625		True	24h_timeout
+IRF original	single_run	400000	400.0	24.0	0.509765625		True	24h_timeout

@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "source_IRs": 7,
+  "source_target_comparisons": 49,
+  "arm_comparisons": 98,
+  "cigar_span_checks": 3701,
+  "native_calls_recovered": 7,
+  "catalogue_candidates": 5340,
+  "raw_IRF_rerun": false,
+  "all_arm_coverages_in_unit_interval": true,
+  "coordinate_system": "0-based half-open except original largest_ir_by_genome.tsv (1-based inclusive)",
+  "source_call_definition": "Greatest mean arm length among the retained sweep calls; MaxLength parameter 2000000 limits stems; gapped genomic arm spans can exceed this slightly.",
+  "orthology_caution": "Genome-wide matches are repeat-family homology, not orthology. A pair of collinear unique flanks brackets each inferred orthologous arm. Overlapping brackets do not resolve two distinct arms. Source positions shared by both target IR arms are quantified by exact CIGAR projections.",
+  "absence_caution": "Unmapped sequence and absent qualifying catalogue calls are unresolved, not demonstrated losses.",
+  "sensitivity_limit": "asm20 minimap2 seeding/alignment can miss highly diverged satellites. Up to 10 secondary alignments samples repetitive locations; counts and target coverage are lower bounds, not exhaustive copy numbers.",
+  "catalogue_nomination": "Stream all catalogue rows, retain calls with both arms >=10kb. Genomewide candidate requires >=10kb and >=10% mapped target homology in each arm. Retain top200 candidates per source/target and selection by target coverage*sqrt(relative arm size); rerank by common source positions aligned in both target arms. Report partial support at >=10% of either source arm, substantial support at >=50%. A target IR annotation alone does not establish orthology or conserved full-arm architecture.",
+  "native_crossarm_mapping_recovery": {
+    "human": 0.0,
+    "chimpanzee": 0.0,
+    "bonobo": 0.0,
+    "gorilla": 0.1449187284718819,
+    "sumatran_orangutan": 0.0,
+    "bornean_orangutan": 0.0,
+    "siamang": 0.050001800064802336
+  },
+  "cross_species_absence_inference_allowed": false,
+  "native_crossarm_sensitivity_caution": "These tiled mappings do not recover both known IR copies for several native controls. Relative secondary-score filtering and highly repetitive/divergent sequence limit cross-copy recovery. The catalogue-counterpart table is exploratory; it cannot establish absence or whole-arm equivalence. Main figures report only mapped sequence distribution.",
+  "flank_search_max_distance_bp": 30000000,
+  "catalogue_row_count_checks": [
+    {
+      "species": "human",
+      "streamed_rows": 12883974,
+      "expected_rows": 12883974,
+      "native_recovered": true
+    },
+    {
+      "species": "chimpanzee",
+      "streamed_rows": 13704444,
+      "expected_rows": 13704444,
+      "native_recovered": true
+    },
+    {
+      "species": "bonobo",
+      "streamed_rows": 14506858,
+      "expected_rows": 14506858,
+      "native_recovered": true
+    },
+    {
+      "species": "gorilla",
+      "streamed_rows": 41713769,
+      "expected_rows": 41713769,
+      "native_recovered": true
+    },
+    {
+      "species": "sumatran_orangutan",
+      "streamed_rows": 42903298,
+      "expected_rows": 42903298,
+      "native_recovered": true
+    },
+    {
+      "species": "bornean_orangutan",
+      "streamed_rows": 45997095,
+      "expected_rows": 45997095,
+      "native_recovered": true
+    },
+    {
+      "species": "siamang",
+      "streamed_rows": 29002315,
+      "expected_rows": 29002315,
+      "native_recovered": true
+    }
+  ],
+  "total_catalogue_rows_streamed": 200711753,
+  "terminal_orthology_method": "For calls spanning both chromosome ends, use inward unique flanks within 10Mb of each arm, target region within 25% of target chromosome end, and >=2 nonoverlapping collinear source flanks for terminal inference. A single flank is a hint. Inference is one-sided, not repeat boundaries or absence evidence.",
+  "locus_region_comparisons": 49,
+  "terminal_region_rows": 33
+}

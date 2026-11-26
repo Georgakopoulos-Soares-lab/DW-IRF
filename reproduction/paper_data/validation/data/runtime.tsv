@@ -1,0 +1,5 @@
+method	background	runs	returncodes	any_timeout	runtime_seconds_total	peak_rss_mb_max	raw_scored_calls_total
+DW-IRF	chr21	15	0,0,0,0,0,0,0,0,0,0,0,0,0,0,0	False	46.42250418663025	81.906	701
+DW-IRF	random	15	0,0,0,0,0,0,0,0,0,0,0,0,0,0,0	False	42.4134738445282	81.031	668
+IRF original	chr21	1	0	False	28.277294874191284	102.016	274
+IRF original	random	1	0	False	16.160879850387573	98.234	192
