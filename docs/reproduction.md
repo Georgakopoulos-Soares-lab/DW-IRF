@@ -10,14 +10,14 @@ Use Python 3.13, Poppler's `pdftoppm`, and the dependencies below. Arial is used
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r docs/requirements-figures.txt
-python reproduction/build_figures.py --artwork-dir "$DWIRF_ARTWORK_DIR" --output results/figures
-python reproduction/paper_data/plotter.py --list
-python reproduction/paper_data/plotter.py --keep-going
+python reproduction/figures/build.py
+python reproduction/figures/data/plotter.py --list
+python reproduction/figures/data/plotter.py --keep-going
 ```
 
-The main build reads `image4.png`, `image7.png`, `image8.png` and `image9.png` from the author-supplied artwork directory. Figure 5 and the main figure schematics include crops of those source images. Use `--set supplementary` to build the five supplementary figures from the bundled plotting tables and vector source. Each publication build writes PDF, SVG, 600 dpi PNG, a combined PDF preview, and panel sources or layout metadata. The 16 separate plotting bundles write PDFs and PNGs alongside the processed data in ignored `plots/` directories.
+The [figure index](../reproduction/figures/README.md) links all ten approved PDF masters, bundled inputs, and panel sources. The figure build reads the retained data and artwork crops from the checkout. It writes PDF, SVG, 600 dpi PNG, combined previews, and panel manifests under `results/figures/`. Use `--set supplementary` or `--set main` to build one set. The 16 supporting plot bundles write PDFs and PNGs into ignored `plots/` directories.
 
-The [reproduction index](../reproduction/README.md) maps figures and claims to their data and code. The [supplementary captions](../reproduction/supplementary_figures/CAPTIONS.md) describe uncertainty intervals and the revised panel numbering. Intermediate L1 adjustments, the L1 cumulative curves, gene-age odds ratios and paired conservation differences remain available in supplementary source tables.
+The [supplementary captions](../reproduction/figures/supplementary/CAPTIONS.md) describe the panel numbering and uncertainty intervals. Intermediate L1 adjustments, cumulative curves, gene-age odds ratios, and paired conservation differences are retained in the supplementary source tables.
 
 ## Recomputing analyses
 
@@ -31,6 +31,8 @@ Run historical study scripts from `reproduction/`. Set `DWIRF_DATA_DIR` for refe
 | Gene age and conservation | Use the frozen gene-age mapping with the source supplement, HGNC and RefSeq. For hg38 phyloP, use the pinned genome tracks and matched same-gene locus cohorts. The [track manifest](../reproduction/experiments/phylop_evolutionary_depth_20261115/track_manifest.tsv) records UCSC sources. |
 | TCGA and HPRC | Use authorized exact cohort inputs, native reference catalogues and sample callable regions where applicable. Several workflows build participant- or callset-level intermediates. Keep those outputs in authorized storage. Cohort-level plotting tables retain published estimates, null distributions and interval endpoints. |
 | Comparative primates and case studies | Use the archived curated primary references, native chromosome sizes and search configuration. The comparative case studies require the authorized locus selection and the saved local and reciprocal cross-assembly flank alignments. |
+
+The historical local mirror repair uses `DWIRF_MIRROR_REPAIR_ROOT` with the original matched scanner under `code/` and the matching `chr1.hs1.fa` in that workspace. Repackaging also requires the archived local and remote scanner provenance JSONs. The retained completion certificate is sufficient to check the published mirror catalogue provenance.
 
 Full-genome sweeps, cohort analyses, alignments and null simulations can be expensive. Analysis requirements are separate from [figure requirements](requirements-figures.txt). See [analysis requirements](requirements-analysis.txt) and script imports for optional Python packages. Depending on the study, external tools include IRF 3.09, R/ggplot2, minimap2, MUMmer/dnadiff, bedtools, samtools, UCSC utilities, zstd and a C++ compiler. The Slurm and controlled-data workflows remain historical reproduction paths that require their original inputs.
 

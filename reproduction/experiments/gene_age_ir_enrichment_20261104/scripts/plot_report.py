@@ -77,7 +77,7 @@ def main():
     primary_lengths=lengths[lengths.cohort=='protein_coding']
     report=f'''# Gene age and long-IR association in CHM13v2
 
-Completed locally on {datetime.now(timezone.utc).isoformat()}. All new files are confined to `experiments/gene_age_ir_enrichment_20261104/`. Existing IR outputs and RefSeq annotation were read without modification. No DW-IRF rerun and no `paper_data/` writes.
+Completed locally on {datetime.now(timezone.utc).isoformat()}. All new files are confined to `experiments/gene_age_ir_enrichment_20261104/`. Existing IR outputs and RefSeq annotation were read without modification. No DW-IRF rerun and no `figures/data/` writes.
 
 ## Findings
 
@@ -201,7 +201,7 @@ Use `tools/repeat_finder_analysis_env/bin/python -B` for scientific analysis wit
 5. Run `scripts/analyze.py` for overlaps, 1,000 complete-mask circular shifts, binary sensitivities and logistic regressions.
 6. Run `scripts/plot_report.py` for figures and report; run `scripts/validate.py` for independent exported-output checks, then `scripts/audit.py verify` for file protection.
 
-No DW-IRF rerun, no TACC job, and no `paper_data/` changes are needed. The earlier Sniffles/VAF experiment remains stopped and unchanged.
+No DW-IRF rerun, no TACC job, and no `figures/data/` changes are needed. The earlier Sniffles/VAF experiment remains stopped and unchanged.
 ''')
     print('Wrote both scientific figures, REPORT.md and README.md',flush=True)
 if __name__=='__main__':main()

@@ -4,7 +4,7 @@ import argparse,csv,json,math,shutil
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 EXP=Path(__file__).resolve().parents[1]
-R=EXP/'results';P=ROOT/'paper_data'
+R=EXP/'results';P=ROOT/'figures/data'
 parser=argparse.ArgumentParser();parser.add_argument('--snv-only',action='store_true')
 parser.add_argument('--cna-only',action='store_true')
 parser.add_argument('--use-existing-null-summaries',action='store_true',help='Attach observed CIs for figure review while independent null recollection is running.')

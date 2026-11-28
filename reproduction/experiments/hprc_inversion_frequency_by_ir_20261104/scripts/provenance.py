@@ -28,7 +28,7 @@ def snapshot():
     path=EXP/'metadata/protected_baseline.json.gz'
     if path.exists():raise RuntimeError('Baseline already exists; do not reset it')
     hashes={}
-    for root in [ROOT/'paper_data',BROAD,OLD]:
+    for root in [ROOT/'figures/data',BROAD,OLD]:
         for p in sorted(root.rglob('*')):
             if p.is_file() and not p.is_symlink():hashes[str(p.relative_to(ROOT))]=digest(p)
     data=dict(created_utc=datetime.now(timezone.utc).isoformat(),stat_inventory=inventory(),protected_sha256=hashes)
@@ -45,7 +45,7 @@ def verify():
     for path,h in b['protected_sha256'].items():
         p=ROOT/path
         if not p.exists() or digest(p)!=h:hash_changes.append(path)
-    result=dict(existing_files_checked=len(old),protected_files_sha256_checked=len(b['protected_sha256']),existing_file_stat_changes=changed,new_files_outside_experiment=added,protected_hash_changes=hash_changes,paper_data_unchanged=not any(p.startswith('paper_data/') for p in changed+added+hash_changes),previous_experiments_unchanged=not any(p.startswith('experiments/') for p in changed+added+hash_changes),all_new_artifacts_inside_experiment=not added,no_existing_files_modified=not changed and not hash_changes)
+    result=dict(existing_files_checked=len(old),protected_files_sha256_checked=len(b['protected_sha256']),existing_file_stat_changes=changed,new_files_outside_experiment=added,protected_hash_changes=hash_changes,paper_data_unchanged=not any(p.startswith('figures/data/') for p in changed+added+hash_changes),previous_experiments_unchanged=not any(p.startswith('experiments/') for p in changed+added+hash_changes),all_new_artifacts_inside_experiment=not added,no_existing_files_modified=not changed and not hash_changes)
     (EXP/'metadata/protected_files_validation.json').write_text(json.dumps(result,indent=2)+'\n')
     assert not changed and not added and not hash_changes,result
     print(json.dumps(result,indent=2),flush=True)

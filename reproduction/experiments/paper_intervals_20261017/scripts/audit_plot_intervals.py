@@ -3,7 +3,7 @@
 import csv,hashlib,importlib.util,json,sys
 from pathlib import Path
 import numpy as np
-ROOT=Path(__file__).resolve().parents[3];P=ROOT/'paper_data';E=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[3];P=ROOT/'figures/data';E=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(P))
 from plot_common import plt,BLUE,ORANGE,CHROMS
 import plot_common

@@ -8,8 +8,8 @@ from common import *
 
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--allow-partial',action='store_true');a=ap.parse_args();setup()
- coverage_path=ROOT/'paper_data/primate_comparison/data/genome_summary.tsv'
- cases_path=ROOT/'paper_data/primate_case_study/data/cross_species_architecture.tsv'
+ coverage_path=ROOT/'figures/data/primate_comparison/data/genome_summary.tsv'
+ cases_path=ROOT/'figures/data/primate_case_study/data/cross_species_architecture.tsv'
  coverage=pd.read_csv(coverage_path,sep='\t')
  cases=pd.read_csv(cases_path,sep='\t');assert len(cases)==30
  known={'inverted_alignment_supported','direct_alignment_supported','direct+inverted_alignment_supported','one_aligned_block_no_absence_claim','unresolved'}

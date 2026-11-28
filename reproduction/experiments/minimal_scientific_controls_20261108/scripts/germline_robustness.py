@@ -8,8 +8,8 @@ from common import *
 
 def main():
     setup()
-    paths=[ROOT/'paper_data/hprc_inversions/data/inversions.tsv',
-           ROOT/'paper_data/hprc_inversions/data/inversion_ir_mapping.tsv',
+    paths=[ROOT/'figures/data/hprc_inversions/data/inversions.tsv',
+           ROOT/'figures/data/hprc_inversions/data/inversion_ir_mapping.tsv',
            ALLELES/'both_confident_inversion_alleles.tsv',
            ALLELES/'both_confident_record_assignments.tsv.gz']
     events=pd.read_csv(paths[0],sep='\t')

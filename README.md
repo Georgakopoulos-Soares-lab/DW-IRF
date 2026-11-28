@@ -46,13 +46,13 @@ python3 algorithms/DW-IRF/tests/test_dw_irf_cli.py
 python3 algorithms/DW-IRF/tests/test_dw_irf_lagged_history.py
 ```
 
-The [reproduction guide](docs/reproduction.md) explains how to build the five main and five supplementary figures from `reproduction/`. The [catalogue guide](reproduction/catalogues/README.md) describes the separately archived native TSV, BED12 and merged arm BED files.
+Browse the ten approved PDFs and their source data in the [figure index](reproduction/figures/README.md). The [reproduction guide](docs/reproduction.md) provides the build command and analysis dependencies. The [catalogue guide](reproduction/catalogues/README.md) describes the separately archived native TSV, BED12 and merged arm BED files.
 
 The reserved catalogue DOI is [10.5281/zenodo.24568340](https://doi.org/10.5281/zenodo.24568340). The manuscript DOI is pending.
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) to cite DW-IRF. Publication and archive identifiers are pending.
+Use [CITATION.cff](CITATION.cff) to cite DW-IRF and the catalogue deposit. [DW-IRF on GitHub](https://github.com/Georgakopoulos-Soares-lab/DW-IRF).
 
 DW-IRF adapts Inverted Repeats Finder by Gary Benson and Yevgeniy Gelfand. Please also cite Warburton et al., *Genome Research* 14, 1861–1869 (2004). [Original IRF paper](https://doi.org/10.1101/gr.2542904)
 

@@ -225,8 +225,8 @@ def main():
     for label,part in [('all_unique_pairs',df),('overlap_reduced_pairs',df.loc[collapsed_pair_indices(df)])]:
         a,b,c,e=summarize(part,label);rows+=a;balances+=b;details+=c;effects.append(e)
     # Quantify representation of existing DW-supported records and alleles.
-    events=pd.read_csv(ROOT/'paper_data/hprc_inversions/data/inversions.tsv',sep='\t')
-    maps=pd.read_csv(ROOT/'paper_data/hprc_inversions/data/inversion_ir_mapping.tsv',sep='\t')
+    events=pd.read_csv(ROOT/'figures/data/hprc_inversions/data/inversions.tsv',sep='\t')
+    maps=pd.read_csv(ROOT/'figures/data/hprc_inversions/data/inversion_ir_mapping.tsv',sep='\t')
     assigns=pd.read_csv(ALLELES/'both_confident_record_assignments.tsv.gz',sep='\t')
     events=events.merge(assigns[['event_id','allele_id']],on='event_id',validate='one_to_one')
     events=events[events.event_id.isin(maps.event_id)]

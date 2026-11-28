@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-PAPER = ROOT / 'paper_data'
+PAPER = ROOT / 'figures/data'
 METRICS = ['any_arm_breakpoint',
            'both_breakpoints_in_arms_without_same_ir_pair',
            'same_ir_paired_arm_breakpoint']

@@ -1,12 +1,13 @@
 #!/bin/bash
 set -euo pipefail
-repo=/private/tmp/mirror_repair_20261107/code
-root=/private/tmp/mirror_repair_20261107
+root="${DWIRF_MIRROR_REPAIR_ROOT:?Set DWIRF_MIRROR_REPAIR_ROOT to the staged historical repair workspace}"
+repo="$root/code"
+software_root="${DWIRF_SOFTWARE_ROOT:-$repo}"
 repair=$root/repair_missing_d_values
 mkdir -p "$repair/logs" "$repair/cache"
 export PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR="$repair/cache" XDG_CACHE_HOME="$repair/cache"
-export REPO_ROOT="$repo" TACC_SCRIPT_DIR="${DWIRF_SOFTWARE_ROOT:-${DWIRF_REPO_ROOT:-$PWD}/..}/algorithms/DW-IRF/tacc"
-export DW_IRF_SCRATCH_ROOT=/private/tmp/mirror_repair_20261107
+export REPO_ROOT="$repo" DWIRF_SOFTWARE_ROOT="$software_root" TACC_SCRIPT_DIR="$software_root/algorithms/DW-IRF/tacc"
+export DW_IRF_SCRATCH_ROOT="$root"
 export DW_IRF_RUN_GROUP=experiments/t2t_mirror_repeat_full_genome_arm1k_20260831
 export DW_IRF_RUN_ROOT="$root" DW_IRF_COPY_COMPACT_TO_WORK=0
 export DW_IRF_KEEP_BULKY_DIAGNOSTICS=0 DW_IRF_KEEP_RAW_STDOUT=0
@@ -22,12 +23,12 @@ export DW_IRF_CAP_INWARD_ALIGNMENT=0 DW_IRF_CACHE_POST_ALIGNOUT_DUP_REJECTIONS=1
 export DW_IRF_POST_ALIGNOUT_DUP_CACHE_RADIUS=1200 DW_IRF_DUP_REJECTION_CACHE_RADIUS=1200
 export DW_IRF_POST_ALIGNOUT_CONTAINMENT=1 DW_IRF_ADAPTIVE_PREALIGN_CHAIN_FILTER=1
 export DW_IRF_DUPLICATE_CRITERIA_MODE=default
-export CHROM=chr1 FASTA="/private/tmp/mirror_repair_20261107/chr1.hs1.fa"
+export CHROM=chr1 FASTA="$root/chr1.hs1.fa"
 export REPEAT_TYPE=mirror MODE=mirror W=1200 INTERVAL_SIZE=1200 TUPLE_INDEX=3
 export MIN_REPORT_ARM=1000 TIMEOUT_SECONDS=0 BUILD_FIRST=0 PYTHON="${PYTHON:-python3}"
 unset TASK_OUTPUT_DIR TASK_CALLS_TSV TASK_STATUS_TSV TASK_APPEND_LOCK
 cd "$repo"
-make -C "${DWIRF_SOFTWARE_ROOT:-$PWD/..}"/algorithms/DW-IRF/full_source dw_irf > "$repair/logs/build.out" 2>&1
+make -C "$software_root/algorithms/DW-IRF/full_source" dw_irf > "$repair/logs/build.out" 2>&1
 for D in 59540000 59546000 59554000 59576000 68802000; do
     if (( D < 60000000 )); then task=155; else task=179; fi
     export OUTPUT_ROOT="$repair/task_$task"

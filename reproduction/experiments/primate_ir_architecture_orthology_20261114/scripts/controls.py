@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 from collections import Counter
 p=Path(__file__).resolve().parents[1]; root=p.parents[1]
-src=root/'paper_data/primate_case_study/data'
+src=root/'figures/data/primate_case_study/data'
 with (src/'cross_species_architecture.tsv').open() as f:r=list(csv.DictReader(f,delimiter='\t'))
 assert len(r)==30
 with (src/'homologous_pair_validation.tsv').open() as f:pair=list(csv.DictReader(f,delimiter='\t'))

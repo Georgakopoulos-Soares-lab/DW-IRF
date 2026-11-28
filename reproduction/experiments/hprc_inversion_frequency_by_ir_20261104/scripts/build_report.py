@@ -39,7 +39,7 @@ def main():
 
 ## Scope and source cohort
 
-All scripts, intermediate files, results, figures, caches, logs and reports are inside `experiments/hprc_inversion_frequency_by_ir_20261104/`. Inputs were read from the completed broad 2026-10-10 analysis and the earlier 2026-09-12 analysis. No IRF, IR enrichment or null analysis was rerun; no new data were downloaded and no TACC access was needed. Existing outputs and `paper_data/` were not modified; the final audit is `metadata/protected_files_validation.json`.
+All scripts, intermediate files, results, figures, caches, logs and reports are inside `experiments/hprc_inversion_frequency_by_ir_20261104/`. Inputs were read from the completed broad 2026-10-10 analysis and the earlier 2026-09-12 analysis. No IRF, IR enrichment or null analysis was rerun; no new data were downloaded and no TACC access was needed. Existing outputs and `figures/data/` were not modified; the final audit is `metadata/protected_files_validation.json`.
 
 The actual files contain **14,928 unique individual-level PASS autosomal PAV inversion records from 231 individuals**, CHM13v2/hs1, non-reference genotype and span ≥50 bp. HG002 is excluded as in the source cohort. Source confidence strata are 4,738 both-confident, 3,959 one-confident and 6,231 neither-confident records. Both-confident status is an annotation, not a primary exclusion.
 
@@ -157,7 +157,7 @@ Method references: [Rank eta-squared H](https://easystats.github.io/effectsize/r
     (EXP/'REPORT.md').write_text(report)
     readme='''# HPRC inversion carrier frequency by IR relationship
 
-This local experiment reuses the completed CHM13v2/hs1 HPRC PAV inversion and DW-IRF overlap tables. It does not rerun IRF or the earlier enrichment analysis. All new artifacts remain in this directory; `paper_data/` and all previous experiment outputs are protected read-only inputs.
+This local experiment reuses the completed CHM13v2/hs1 HPRC PAV inversion and DW-IRF overlap tables. It does not rerun IRF or the earlier enrichment analysis. All new artifacts remain in this directory; `figures/data/` and all previous experiment outputs are protected read-only inputs.
 
 See [REPORT.md](REPORT.md) for counts, statistics, effect sizes, clustering sensitivity and limitations. Carrier frequency means distinct individuals / 231; it is not read-level VAF or evidence of independent mutation origins.
 

@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "experiments" / "hg38-chrY_curated_IR_detection"
-PAPER_DATA = ROOT / "paper_data" / "curated_chry" / "data"
+PAPER_DATA = ROOT / "figures/data" / "curated_chry" / "data"
 HG38_SWEEP_TAR = (
     ROOT
     / "experiments"

@@ -4,7 +4,7 @@ import sys,os,csv,json,hashlib,shutil,subprocess,tarfile,datetime,importlib.util
 from zoneinfo import ZoneInfo
 ROOT=Path(__file__).resolve().parents[4]
 AUDIT=ROOT/'experiments/mirror_sweep_completeness_audit_20261107'
-OUT=AUDIT/'repair';SOURCES=OUT/'outputs';PAPER=ROOT/'paper_data/mirror_repeats'
+OUT=AUDIT/'repair';SOURCES=OUT/'outputs';PAPER=ROOT/'figures/data/mirror_repeats'
 OLD=ROOT/'experiments/t2t_non_inverted_repeat_sweeps_20260831'
 def read(p):
     with p.open() as f:return list(csv.DictReader(f,delimiter='\t'))
@@ -39,15 +39,15 @@ def main():
     subprocess.run([sys.executable,'-B',str(OLD/'analyze_t2t_mirror_coverage.py'),'--mirror-root',str(catalogue/'mirror'),'--chrom-sizes',str(sizes),'--out-dir',str(analysis)],check=True,env=env)
     mapping={'t2t_mirror_arm_union_coverage_total.tsv':'total.tsv','t2t_mirror_arm_union_coverage_by_chrom.tsv':'by_chrom.tsv','t2t_mirror_geometry_summary.tsv':'geometry_summary.tsv','t2t_mirror_arm_length_vs_spacer_points.tsv':'arm_vs_spacer.tsv'}
     for src,dst in mapping.items():shutil.copyfile(analysis/src,PAPER/'data'/dst)
-    for p in [PAPER/'data/sweep_completion_certificate.json',ROOT/'paper_data/ir_coverage/data/mirror_completion_certificate.json']:save(p,cert)
-    shutil.copyfile(PAPER/'data/total.tsv',ROOT/'paper_data/ir_coverage/data/mirror_total.tsv')
-    shutil.copyfile(PAPER/'data/by_chrom.tsv',ROOT/'paper_data/ir_coverage/data/mirror_by_chrom.tsv')
+    for p in [PAPER/'data/sweep_completion_certificate.json',ROOT/'figures/data/ir_coverage/data/mirror_completion_certificate.json']:save(p,cert)
+    shutil.copyfile(PAPER/'data/total.tsv',ROOT/'figures/data/ir_coverage/data/mirror_total.tsv')
+    shutil.copyfile(PAPER/'data/by_chrom.tsv',ROOT/'figures/data/ir_coverage/data/mirror_by_chrom.tsv')
     manifest=json.loads((analysis/'analysis_manifest.json').read_text())
     manifest.update(completion_status='COMPLETE',completion_certificate=str(PAPER/'data/sweep_completion_certificate.json'),completed_D_values=cert['successful_D_values'],expected_D_values=cert['expected_D_values'],repair_job_id=cert['job_id'],repair_execution_id=cert['repair_execution_id'],canonical_mirror_root=str(Path(os.environ.get('DWIRF_WORK_ROOT', 'results')) / 't2t_mirror_repeat_full_genome_arm1k_20260831/mirror'))
     save(analysis/'analysis_manifest.json',manifest);save(PAPER/'data/manifest.json',manifest)
     # Regenerate only mirror-dependent plots; preserve all unrelated IR panels.
     subprocess.run([sys.executable,'-B',str(PAPER/'plot.py')],check=True,env=env)
-    script=ROOT/'paper_data/ir_coverage/plot.py';text=script.read_text()
+    script=ROOT/'figures/data/ir_coverage/plot.py';text=script.read_text()
     start=text.index('    # Mirror-repeat arm coverage is plotted alone')
     end=text.index('\n\nif __name__ == "__main__":')
     if 'def plot_mirror_coverage()' not in text:
@@ -57,7 +57,7 @@ def main():
         script.write_text(text)
     subprocess.run([sys.executable,'-B',str(script),'--mirror-only'],check=True,env=env)
     total=read(PAPER/'data/total.tsv')[0];geom=read(PAPER/'data/geometry_summary.tsv')[0]
-    ir=next(r for r in read(ROOT/'paper_data/ir_coverage/data/hg38_t2t_total.tsv') if r['assembly']=='T2T-CHM13v2')
+    ir=next(r for r in read(ROOT/'figures/data/ir_coverage/data/hg38_t2t_total.tsv') if r['assembly']=='T2T-CHM13v2')
     n=int(total['total_retained_calls']);bp=int(total['total_arm_union_bp']);pct=100*bp/int(total['total_chrom_size_bp']);ratio=int(ir['total_ir_arm_union_bp'])/bp
     stats=dict(mirror_retained_calls=n,mirror_arm_union_bp=bp,genome_bp=int(total['total_chrom_size_bp']),mirror_arm_coverage_percent=pct,IR_arm_union_bp=int(ir['total_ir_arm_union_bp']),IR_to_mirror_coverage_ratio=ratio,IR_to_mirror_call_ratio=int(ir['total_retained_calls'])/n,expected_D_values=1558650,successful_D_values=1558650,missing_D_values=0,failed_D_values=0,job_id=cert['job_id'],repair_execution_id=cert['repair_execution_id'],additional_raw_repair_calls=cert['additional_raw_repair_calls'])
     save(OUT/'metadata/final_statistics.json',stats)
@@ -80,22 +80,22 @@ The completed catalogue contains **{n:,} calls** covering **{bp:,} bp ({pct:.8f}
 This is a descriptive comparison of the two catalogues under their stated search/filter parameters, without a positional null. Completion of the requested grid does not establish a mutational mechanism or structural folding. Direct and everted repeats are outside this survey. `plot.py` regenerates the chromosome coverage, genome total and arm/spacer plots as PDF and PNG.
 '''
     (PAPER/'summary.md').write_text(summary)
-    p=ROOT/'paper_data/ir_coverage/summary.md';s=p.read_text().replace('the completed portion of the CHM13v2 mirror-repeat sweep','the completed CHM13v2 mirror-repeat sweep')
+    p=ROOT/'figures/data/ir_coverage/summary.md';s=p.read_text().replace('the completed portion of the CHM13v2 mirror-repeat sweep','the completed CHM13v2 mirror-repeat sweep')
     oldline=next(l for l in s.splitlines() if l.startswith(('The collected mirror-repeat catalogue contains','The completed mirror-repeat catalogue contains')))
     newline=f'The completed mirror-repeat catalogue contains {n:,} calls and covers {bp:,} bp, or {pct:.5f}% of CHM13v2. All 1,558,650 planned D values have successful completion records. IR arms cover {ratio:.8f}× as much sequence under the same assembly denominator. The position profile reveals sharp local IR-arm coverage peaks, many near centromeric sequence, against a much lower chromosome-wide baseline.'
     p.write_text(s.replace(oldline,newline))
-    p=ROOT/'paper_data/README.md';p.write_text(p.read_text().replace('for the collected long-repeat sweep','for the completed, D-grid-certified long-repeat sweep'))
+    p=ROOT/'figures/data/README.md';p.write_text(p.read_text().replace('for the collected long-repeat sweep','for the completed, D-grid-certified long-repeat sweep'))
     p=OLD/'README.md';s=p.read_text()
-    if '## Certified completion (7 November 2026)' not in s:s+='\n## Certified completion (7 November 2026)\n\nAll 1,558,650 planned chromosome/distance values have successful status records after five targeted chr1 reruns and production-rule recollection. The current catalogue and required plots are reproduced from the certified outputs. See `paper_data/mirror_repeats/data/sweep_completion_certificate.json` and `experiments/mirror_sweep_completeness_audit_20261107/REPORT.md`.\n'
+    if '## Certified completion (7 November 2026)' not in s:s+='\n## Certified completion (7 November 2026)\n\nAll 1,558,650 planned chromosome/distance values have successful status records after five targeted chr1 reruns and production-rule recollection. The current catalogue and required plots are reproduced from the certified outputs. See `figures/data/mirror_repeats/data/sweep_completion_certificate.json` and `experiments/mirror_sweep_completeness_audit_20261107/REPORT.md`.\n'
     p.write_text(s)
     # Replace section 5 and the specific stale qualifiers elsewhere in the evidence ledger.
     p=ROOT/'results.md';s=p.read_text();a=s.index('# 5. Mirror-repeat control');b=s.index('# 6. Genomic annotation enrichment',a)
     sec=f'''# 5. Mirror-repeat control
 
-Mirror matching reverses sequence without complementing it (`-mr` changes nucleotide complement mapping to identity). The production W/step/tuple/score/min-arm/coverage conventions match the IR search. **The planned mirror sweep is complete: 1,558,650/1,558,650 successful D values across all 24 nuclear chromosomes**, certified on 7 November 2026 after the five targeted chr1 reruns and production-rule recollection ({run_label}). Exact per-chromosome status/grid hashes and repair exit codes are in `paper_data/mirror_repeats/data/sweep_completion_certificate.json`.
+Mirror matching reverses sequence without complementing it (`-mr` changes nucleotide complement mapping to identity). The production W/step/tuple/score/min-arm/coverage conventions match the IR search. **The planned mirror sweep is complete: 1,558,650/1,558,650 successful D values across all 24 nuclear chromosomes**, certified on 7 November 2026 after the five targeted chr1 reruns and production-rule recollection ({run_label}). Exact per-chromosome status/grid hashes and repair exit codes are in `figures/data/mirror_repeats/data/sweep_completion_certificate.json`.
 
 '''
-    for name in ['total.tsv','geometry_summary.tsv','by_chrom.tsv']:sec+=f'Source: `paper_data/mirror_repeats/data/{name}`. Values are transcribed at stored precision.\n\n'+table(PAPER/'data'/name)+'\n\n'
+    for name in ['total.tsv','geometry_summary.tsv','by_chrom.tsv']:sec+=f'Source: `figures/data/mirror_repeats/data/{name}`. Values are transcribed at stored precision.\n\n'+table(PAPER/'data'/name)+'\n\n'
     sec+=f'| calculation | value |\n| --- | --- |\n| IR union bp / mirror union bp | {ratio} |\n| IR calls / mirror calls | {stats["IR_to_mirror_call_ratio"]} |\n| mirror coverage percent | {pct} |\n\nThe comparison shows much greater long reverse-complement than reversal-only homology under these workflows. It does not isolate a mutational mechanism, normalize nucleotide/repeat composition or verify structural folding. The coverage ratio is a descriptive comparison of the certified catalogues under the specified search/filter parameters.\n\n'
     s=s[:a]+sec+s[b:]
     replacements={
@@ -106,7 +106,7 @@ Mirror matching reverses sequence without complementing it (`-mr` changes nucleo
         '“The mirror sweep was complete and proves an inversion-specific mechanism.” | Collected mirror coverage is much smaller under comparable intended parameters; missing shards and distinct sequence backgrounds limit interpretation.':'“The mirror comparison proves an inversion-specific mechanism.” | Mirror coverage is much smaller in the completed sweep; distinct sequence backgrounds and lack of functional evidence limit mechanistic interpretation.',
         'T2Tmirrorsweepcollectedportion':'certified complete T2T mirror sweep',
         'failed/missingDshardsskipped':'1,558,650/1,558,650 successful planned D values',
-        '| Mirrorcompleteness | fullmatchedcontrolassumed | collectedfailedshardsskipped; countunknownlocally | paper_data/mirror_repeats/summary.md | intendedparameterparity!=coveragecomplete |':'| Mirror sweep certification | matched-control grid | 1,558,650/1,558,650 successful D values; five targeted reruns verified | paper_data/mirror_repeats/data/sweep_completion_certificate.json | resolved; counts and coverage refreshed |',
+        '| Mirrorcompleteness | fullmatchedcontrolassumed | collectedfailedshardsskipped; countunknownlocally | figures/data/mirror_repeats/summary.md | intendedparameterparity!=coveragecomplete |':'| Mirror sweep certification | matched-control grid | 1,558,650/1,558,650 successful D values; five targeted reruns verified | figures/data/mirror_repeats/data/sweep_completion_certificate.json | resolved; counts and coverage refreshed |',
         '- Fully certified mirror-sweep completion and exact missing-shard list.\n':''
     }
     for old,new in replacements.items():s=s.replace(old,new)
@@ -134,7 +134,7 @@ The three mirror-repeat figure pairs and the Figure 2 mirror-coverage figure pai
 
 ## Reproducibility
 
-- Current certificate: `paper_data/mirror_repeats/data/sweep_completion_certificate.json`.
+- Current certificate: `figures/data/mirror_repeats/data/sweep_completion_certificate.json`.
 - Final statistics: `repair/metadata/final_statistics.json`.
 - Submitted scripts, job metadata, per-D outputs and full source catalogue: `repair/`.
 - Dated pre-repair logs and status audit remain under `evidence/` as provenance; the certificate and this report describe the current sweep.

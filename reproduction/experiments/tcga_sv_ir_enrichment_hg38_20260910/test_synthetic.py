@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import csv
+import os
 import subprocess
 import sys
 import tempfile
@@ -25,10 +26,20 @@ def rows(path: Path) -> list[dict[str, str]]:
 
 def main() -> int:
     root = Path(__file__).resolve().parent
-    broad_bin = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/private/tmp/sv_ir_broad_check")
-    paired_bin = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("/private/tmp/sv_ir_paired_check")
     with tempfile.TemporaryDirectory(prefix="sv_ir_test_") as tmp_name:
         tmp = Path(tmp_name)
+        binaries = []
+        for index, engine in enumerate(("sv_ir_broad", "sv_ir_paired"), start=1):
+            if len(sys.argv) > index:
+                binaries.append(Path(sys.argv[index]).resolve())
+                continue
+            binary = tmp / engine
+            subprocess.run(
+                [os.environ.get("CXX", "c++"), "-std=c++17", "-O2", root / f"{engine}.cpp", "-o", binary],
+                check=True,
+            )
+            binaries.append(binary)
+        broad_bin, paired_bin = binaries
         union = tmp / "union"
         for chrom in CHROMS:
             body = "chrom\tstart\tend\n"

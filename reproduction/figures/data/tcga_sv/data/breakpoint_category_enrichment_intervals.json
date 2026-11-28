@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "replicates": 5000,
+  "seed": 20261019,
+  "blocks": 5387,
+  "block_unit": "tumor; original arithmetic mean of callset rates within tumor",
+  "observed_values_preserved": true,
+  "observed_CIs_reported": false,
+  "null_interval": "Central 95% reference range across 1000 original circular shifts",
+  "enrichment_interval": "95% block-bootstrap percentile CI conditional on fixed null mean; not a joint patient/null uncertainty interval",
+  "point_reconciliation_max_absolute_difference": 3.7610623151995703e-07,
+  "point_reconciliation_tolerance": 5e-07,
+  "source": "authorized-research-archive:paper_data/tcga_sv/data/breakpoint_category_callset_blocks.tsv",
+  "source_sha256": "29efc008d50475dde5f74617f78070737593f30ab8c83a09c8e5bf3d04a828ab",
+  "definitions": "Same-IR opposite-arm events excluded from both-arm complement before bootstrapping"
+}

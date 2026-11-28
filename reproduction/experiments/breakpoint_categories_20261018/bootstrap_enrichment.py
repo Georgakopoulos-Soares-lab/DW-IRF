@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[2]
-P=ROOT/'paper_data'
+P=ROOT/'figures/data'
 E=Path(__file__).resolve().parent
 B=5000
 SEED=20261018

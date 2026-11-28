@@ -23,7 +23,7 @@ def aggregate(counts,denom,tumor):
     assert np.isclose(rates[0],obs.mean(),rtol=1e-12)
     return rates,obs,int(evaluable.sum()),int(ok.sum())
 def main():
-    sources=[ROOT/'paper_data/tcga_cna/data/breakpoint_genomewide.tsv',ROOT/'paper_data/tcga_cna/data/paired_genomewide.tsv',ROOT/'paper_data/tcga_sv/data/orientation.tsv']
+    sources=[ROOT/'figures/data/tcga_cna/data/breakpoint_genomewide.tsv',ROOT/'figures/data/tcga_cna/data/paired_genomewide.tsv',ROOT/'figures/data/tcga_sv/data/orientation.tsv']
     baseline={str(p.relative_to(ROOT)):sha(p) for p in sources}
     json_out(EXP/'metadata/source_hashes_before.json',baseline)
     # Fig 3C: retain all source records. No finer bins or interpolated points.

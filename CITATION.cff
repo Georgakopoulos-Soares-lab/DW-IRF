@@ -3,6 +3,7 @@ title: Distance-Windowed Inverted Repeats Finder (DW-IRF)
 message: Cite this software, the associated manuscript and the versioned catalogue deposit when using their results. The reserved catalogue DOI is 10.5281/zenodo.24568340.
 abstract: Distance-windowed search for approximate inverted repeats in genomic FASTA sequences.
 type: software
+repository-code: https://github.com/Georgakopoulos-Soares-lab/DW-IRF
 authors:
   - family-names: Patil
     given-names: Archit

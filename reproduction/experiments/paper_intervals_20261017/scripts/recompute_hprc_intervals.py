@@ -4,7 +4,7 @@ import csv,json
 from pathlib import Path
 import numpy as np
 ROOT=Path(__file__).resolve().parents[3]
-DATA=ROOT/'paper_data/hprc_snv/data'
+DATA=ROOT/'figures/data/hprc_snv/data'
 OUT=Path(__file__).resolve().parents[1]/'results'
 def read(p):
  with p.open() as f:return list(csv.DictReader(f,delimiter='\t'))

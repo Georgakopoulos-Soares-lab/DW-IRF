@@ -63,7 +63,7 @@ Prepared 6 November 2026. Data only; no figures changed and no enrichment permut
 
 `fig3C_CNA_length_combined_gain_loss_wide.csv` has the five existing length-bin points for all CNAs (gains and losses combined), in plotting order. Each metric has its enrichment ratio and 95% patient-bootstrap CI. Use this for a line plot through the existing points.
 
-`fig3C_CNA_length_all_source_points.csv` preserves all 54 rows from the requested `paper_data/tcga_cna/data/breakpoint_genomewide.tsv`, plus the 18 same-IR paired rows from `paired_genomewide.tsv`. The extra paired source is included because the repository plot `paired_by_length` uses that table. The `source_table`, `metric`, `cna_type` and `length_stratum` columns distinguish every record. Filter `cna_type=all` for gains/losses combined; `all_lengths` rows are whole-cohort summaries, not extra length-axis points. Gain-only and loss-only records are also retained.
+`fig3C_CNA_length_all_source_points.csv` preserves all 54 rows from the requested `figures/data/tcga_cna/data/breakpoint_genomewide.tsv`, plus the 18 same-IR paired rows from `paired_genomewide.tsv`. The extra paired source is included because the repository plot `paired_by_length` uses that table. The `source_table`, `metric`, `cna_type` and `length_stratum` columns distinguish every record. Filter `cna_type=all` for gains/losses combined; `all_lengths` rows are whole-cohort summaries, not extra length-axis points. Gain-only and loss-only records are also retained.
 
 There are five length bins, not individual-length estimates. No interpolation, smoothing, extra bins or invented x coordinates are supplied. `length_bin_order` is an ordinal plotting order. Numeric bin bounds and inclusive/exclusive flags retain the original engine's exact definitions: <100 kb; 100 kb–1 Mb inclusive; >1–10 Mb; >10–50 Mb; >50 Mb. Blank upper bound means unbounded; blanks are not zero.
 
@@ -93,7 +93,7 @@ Fractions are 0–1. Columns ending in `_percent` are 0–100. Ratios are fold e
 '''
     (SHARE/'README.md').write_text(readme)
     # Add the requested combined source alongside the existing four-category table.
-    canonical=ROOT/'paper_data/tcga_sv/data/orientation_combined.tsv'
+    canonical=ROOT/'figures/data/tcga_sv/data/orientation_combined.tsv'
     shutil.copyfile(SHARE/'fig3F_SV_combined_orientations.tsv',canonical)
     validation=dict(status='PASS',Fig3C_all_original_72_rows_preserved=True,Fig3C_wide_points_match_source=True,Fig3F_observed_hierarchy_independently_recomputed=True,Fig3F_original_1000_null_iterations_recovered=True,Fig3F_null_quantiles_ratios_and_P_values_recomputed=True,Fig3F_bootstrap_5000_draw_CIs_recomputed=True,original_source_files_unchanged=all(sha(ROOT/k)==v for k,v in sourcehash.items()),plots_created=0,plots_modified=0,canonical_combined_source=str(canonical.relative_to(ROOT)),canonical_sha256=sha(canonical))
     (EXP/'metadata/final_validation.json').write_text(json.dumps(validation,indent=2)+'\n')
@@ -101,6 +101,6 @@ Fractions are 0–1. Columns ending in `_percent` are 0–100. Ratios are fold e
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
         for p in sorted(SHARE.iterdir()):
             if p.is_file():z.write(p,p.name)
-    (EXP/'README.md').write_text('Share `fig3C_fig3F_source_data_20261106.zip`. See `share/README.md` for definitions and uncertainty. Scripts reproduce a data-only export from the existing sources; the canonical combined table is `paper_data/tcga_sv/data/orientation_combined.tsv`. All figures and previous source tables were left unchanged.\n\nOrder: export_saved_orientation_counts.py on Vista → prepare_source_data.py with bundled scientific Python → export_tables.mjs with bundled artifact-tool → finalize.py with bundled scientific Python.\n')
+    (EXP/'README.md').write_text('Share `fig3C_fig3F_source_data_20261106.zip`. See `share/README.md` for definitions and uncertainty. Scripts reproduce a data-only export from the existing sources; the canonical combined table is `figures/data/tcga_sv/data/orientation_combined.tsv`. All figures and previous source tables were left unchanged.\n\nOrder: export_saved_orientation_counts.py on Vista → prepare_source_data.py with bundled scientific Python → export_tables.mjs with bundled artifact-tool → finalize.py with bundled scientific Python.\n')
     print(json.dumps(validation,indent=2));print('Share archive:',archive,'bytes',archive.stat().st_size)
 if __name__=='__main__':main()

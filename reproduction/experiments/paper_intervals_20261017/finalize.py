@@ -4,7 +4,7 @@ import csv,hashlib,json
 from pathlib import Path
 import numpy as np
 from PIL import Image
-E=Path(__file__).resolve().parent;ROOT=E.parents[1];P=ROOT/'paper_data'
+E=Path(__file__).resolve().parent;ROOT=E.parents[1];P=ROOT/'figures/data'
 def read(p):
  with p.open() as f:return list(csv.DictReader(f,delimiter='\t'))
 snv=read(P/'tcga_snv/data/bootstrap_intervals.tsv')
@@ -108,7 +108,7 @@ all-CNA summaries retain 1,000 complete draws. The trace-completeness audit and
 secondary corrections are retained in both the experiment and CNA paper data.
 `results/hprc_snv_interval_audit.tsv`
 checks all 23 HPRC scopes. Patient counts/histograms and interval endpoints are
-also retained in the corresponding `paper_data/*/data/` folders. Figures are
+also retained in the corresponding `figures/data/*/data/` folders. Figures are
 editable PDFs and 300-DPI PNGs. Final output hashes are in `metadata/output_sha256.tsv`.
 
 Remote experiment: `$DWIRF_WORK_ROOT/paper_intervals_20261017`.

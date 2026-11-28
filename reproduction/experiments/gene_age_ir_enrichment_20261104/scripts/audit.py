@@ -21,7 +21,7 @@ def inventory():
 def snapshot():
     path=EXP/'metadata/protected_baseline.json.gz'
     assert not path.exists(),'Never reset the baseline'
-    records=inventory();hashes={str(p.relative_to(ROOT)):sha(p) for p in (ROOT/'paper_data').rglob('*') if p.is_file()}
+    records=inventory();hashes={str(p.relative_to(ROOT)):sha(p) for p in (ROOT/'figures/data').rglob('*') if p.is_file()}
     with gzip.open(path,'wt') as f:json.dump(dict(stat_inventory=records,paper_data_sha256=hashes),f)
     matches=[];count=0;failures=[]
     for rel in records:
@@ -39,7 +39,7 @@ def verify():
     with gzip.open(EXP/'metadata/protected_baseline.json.gz','rt') as f:b=json.load(f)
     now=inventory();old=b['stat_inventory'];changed=[p for p in old if now.get(p)!=old[p]];added=sorted(set(now)-set(old))
     bad=[rel for rel,h in b['paper_data_sha256'].items() if not (ROOT/rel).is_file() or sha(ROOT/rel)!=h]
-    data=dict(existing_files_checked=len(old),existing_file_changes=changed,new_files_outside_experiment=added,paper_data_hash_changes=bad,paper_data_unchanged=not bad and not any(p.startswith('paper_data/') for p in changed+added),previous_experiments_unchanged=not any(p.startswith('experiments/') for p in changed+added),all_writes_confined_to_experiment=not changed and not added and not bad)
+    data=dict(existing_files_checked=len(old),existing_file_changes=changed,new_files_outside_experiment=added,paper_data_hash_changes=bad,paper_data_unchanged=not bad and not any(p.startswith('figures/data/') for p in changed+added),previous_experiments_unchanged=not any(p.startswith('experiments/') for p in changed+added),all_writes_confined_to_experiment=not changed and not added and not bad)
     (EXP/'metadata/protected_files_validation.json').write_text(json.dumps(data,indent=2)+'\n');assert not changed and not added and not bad,data
     print(json.dumps(data,indent=2),flush=True)
 if __name__=='__main__':

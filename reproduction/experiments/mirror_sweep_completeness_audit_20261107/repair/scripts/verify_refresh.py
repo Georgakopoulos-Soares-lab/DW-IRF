@@ -5,7 +5,7 @@ import csv, json, hashlib, statistics, tarfile
 BASE=Path(__file__).resolve().parents[2]
 ROOT=BASE.parents[1]
 REPAIR=BASE/'repair'
-PAPER=ROOT/'paper_data/mirror_repeats'
+PAPER=ROOT/'figures/data/mirror_repeats'
 def rows(p):
     with p.open() as f:return list(csv.DictReader(f,delimiter='\t'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -50,15 +50,15 @@ def main():
     unchanged=[]
     for original in json.loads((REPAIR/'metadata/local_before_refresh.json').read_text()):
         p=Path(original['path']);rel=str(p.relative_to(ROOT))
-        if rel.startswith('paper_data/ir_coverage/') and rel not in {
-            'paper_data/ir_coverage/plot.py','paper_data/ir_coverage/summary.md',
-            'paper_data/ir_coverage/data/mirror_total.tsv','paper_data/ir_coverage/data/mirror_by_chrom.tsv',
-            'paper_data/ir_coverage/plots/mirror_coverage.pdf','paper_data/ir_coverage/plots/mirror_coverage.png'}:
+        if rel.startswith('figures/data/ir_coverage/') and rel not in {
+            'figures/data/ir_coverage/plot.py','figures/data/ir_coverage/summary.md',
+            'figures/data/ir_coverage/data/mirror_total.tsv','figures/data/ir_coverage/data/mirror_by_chrom.tsv',
+            'figures/data/ir_coverage/plots/mirror_coverage.pdf','figures/data/ir_coverage/plots/mirror_coverage.png'}:
             assert sha(p)==original['sha256'],rel
             unchanged.append(rel)
     figures=[]
     for folder,names in [(PAPER/'plots',['coverage_by_chrom','coverage_total','arm_length_vs_spacer']),
-                         (ROOT/'paper_data/ir_coverage/plots',['mirror_coverage'])]:
+                         (ROOT/'figures/data/ir_coverage/plots',['mirror_coverage'])]:
         for name in names:
             for ext in ['png','pdf']:
                 p=folder/(name+'.'+ext);assert p.stat().st_size>1000

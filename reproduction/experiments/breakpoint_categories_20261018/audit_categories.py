@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[2]
-P=ROOT/'paper_data';E=Path(__file__).resolve().parent
+P=ROOT/'figures/data';E=Path(__file__).resolve().parent
 sys.path.insert(0,str(P))
 import plot_common as common
 from matplotlib.collections import LineCollection

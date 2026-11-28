@@ -4,7 +4,7 @@ sys.dont_write_bytecode=True
 from pathlib import Path
 import numpy as np
 import pandas as pd
-sys.path.insert(0,str(Path(__file__).resolve().parents[2] / 'paper_data'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2] / 'figures/data'))
 from plot_common import plt,setup,save,BLUE,ORANGE,GREEN,GRAY,NEAR_BLACK
 HERE=Path(__file__).resolve().parent
 LABELS={'same_gene':'Same gene','same_intron':'Same intron','strict_nonexonic':'Strict non-exonic'}
