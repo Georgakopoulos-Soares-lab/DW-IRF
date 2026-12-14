@@ -1,3 +1,9 @@
+/* Modified for DW-IRF in the 2026-11-26 source snapshot.
+ * The original Easy Life license notice and book attributions follow.
+ * Archit Patil's original DW-IRF contributions: AGPL-3.0-or-later.
+ * See docs/licensing.md for the scope of those terms.
+ */
+
 #include <stdio.h>
 #include <stdlib.h> 
 #include <string.h> 

@@ -4,12 +4,13 @@
 from __future__ import annotations
 
 import os
+import tempfile
 from pathlib import Path
 
 # Keep Matplotlib/font caches out of the repository and avoid depending on a
 # writable home directory when figures are regenerated on a cluster node.
-os.environ.setdefault("MPLCONFIGDIR", "/tmp/repeat_finder_matplotlib")
-os.environ.setdefault("XDG_CACHE_HOME", "/tmp/repeat_finder_cache")
+os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "repeat_finder_matplotlib"))
+os.environ.setdefault("XDG_CACHE_HOME", str(Path(tempfile.gettempdir()) / "repeat_finder_cache"))
 
 import matplotlib
 

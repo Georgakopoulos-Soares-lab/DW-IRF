@@ -1,10 +1,12 @@
 # Publication reproduction
 
-Build and test the detector using the [software README](../README.md). Use this guide to reproduce the figures and to locate the inputs for the underlying analyses.
+Build and test the detector using the [software README](../README.md). The figure workflow renders the manuscript panels from bundled processed data and artwork. Full computational reruns recreate the underlying results and require the original external or authorized inputs listed below.
 
 ## Figures from processed data
 
-Use Python 3.13, Poppler's `pdftoppm`, and the dependencies below. Arial is used for selected panels when it is available. Keep the fonts and dependency versions fixed when comparing page layout.
+The clean figure build was tested on macOS 27.2.1 (arm64) with Python 3.13.3 and Poppler 26.11.0 (`pdftoppm`). The pinned Python dependencies are matplotlib 3.10.8, NumPy 2.5.1, pandas 3.0.3, Pillow 12.3.0, and pypdf 6.4.1. Arial is used for selected panels when it is available. Keep the fonts and dependency versions fixed when comparing page layout. [Figure dependency pins](requirements-figures.txt)
+
+On the audited machine, installing the pinned Python packages into an existing clean virtual environment took **8.88 s** wall-clock. Python and Poppler were already installed. The subsequent figure build took **59.77 s**. All ten rebuilt PDFs matched the checked-in masters in page dimensions and extracted text.
 
 ```sh
 python3 -m venv .venv
@@ -19,13 +21,13 @@ The [figure index](../reproduction/figures/README.md) links all ten approved PDF
 
 The [supplementary captions](../reproduction/figures/supplementary/CAPTIONS.md) describe the panel numbering and uncertainty intervals. Intermediate L1 adjustments, cumulative curves, gene-age odds ratios, and paired conservation differences are retained in the supplementary source tables.
 
-## Recomputing analyses
+## Full computational reruns
 
-Run historical study scripts from `reproduction/`. Set `DWIRF_DATA_DIR` for reference or cohort data when supported. For Slurm, set `DWIRF_REPO_ROOT` to the absolute path of `reproduction/`, `DWIRF_SOFTWARE_ROOT` to its parent, and select a site-specific account, partition, Python environment and scratch directory. The scripts preserve their historical study subpaths so cross-study inputs can be placed consistently. Some historical launchers require additional authorized inputs or stage-specific paths described in their source. Consult the [analysis index](../reproduction/experiments/README.md).
+Recomputing the analyses requires external inputs such as the exact reference assemblies, annotations, and authorized cohort data. Some reruns also depend on historical manifests and run records. Run historical study scripts from `reproduction/`. Set `DWIRF_DATA_DIR` for reference or cohort data when supported. For Slurm, set `DWIRF_REPO_ROOT` to the absolute path of `reproduction/`, `DWIRF_SOFTWARE_ROOT` to its parent, and select a site-specific account, partition, Python environment and scratch directory. The scripts preserve their historical study subpaths so cross-study inputs can be placed consistently. Some historical launchers require additional authorized inputs or stage-specific paths described in their source. Consult the [analysis index](../reproduction/experiments/README.md).
 
 | Workflow | Required inputs and settings |
 | --- | --- |
-| Runtime, synthetic truth sets and curated Y | Native hs1 chrY and GRCh38 chr21 background. Run benchmarks with the official upstream IRF 3.09 binary. The [benchmark](../reproduction/experiments/chry_irf_dwirf_benchmark_linear_20260721/run_benchmark.py) and [synthetic validation](../reproduction/experiments/synthetic_irf_dwirf_validation_20260909/run_synthetic_validation.py) expose input flags. The historical P1 all-haplotype launcher also requires the original authorized manifests and precursor helpers. |
+| Runtime, synthetic truth sets and curated Y | Native hs1 chrY and GRCh38 chr21 background. Run benchmarks with the official upstream IRF 3.09 binary. The [benchmark](../reproduction/experiments/chry_irf_dwirf_benchmark_linear_20260721/run_benchmark.py) and [synthetic validation](../reproduction/experiments/synthetic_irf_dwirf_validation_20260909/run_synthetic_validation.py) expose input flags. The historical P1 all-haplotype launcher needs the original assembly and sample manifests in its `metadata/` directory and the precursor scripts `select_samples.py`, `fetch_ncbi_reports.py` and `run_with_memory_guard.sh`. Set `DWIRF_P1_SOURCE_SCRIPTS` to the directory containing those helpers from the original authorized workspace. |
 | Genome catalogues and mirror repeats | Start from matching native references. See the [catalogue guide](../reproduction/catalogues/README.md) and the deposit's per-assembly files for the D grid, score, arm threshold, suppression profile, provenance exceptions and coordinate conversions. |
 | Arm coverage, context, substrate and TE analyses | Supply the native arm unions, chromosome sizes, RefSeq annotation, RepeatMasker, CenSat and segmental duplications. The context null uses 1,000 chromosome-wise circular shifts with seed 1. TE age, L1 and Alu analyses have separate estimands and manifests in their study directories. |
 | Gene age and conservation | Use the frozen gene-age mapping with the source supplement, HGNC and RefSeq. For hg38 phyloP, use the pinned genome tracks and matched same-gene locus cohorts. The [track manifest](../reproduction/experiments/phylop_evolutionary_depth_20261115/track_manifest.tsv) records UCSC sources. |
@@ -43,7 +45,7 @@ Full-genome sweeps, cohort analyses, alignments and null simulations can be expe
 | Human references | Obtain GRCh38/hg38 and T2T-CHM13v2.0/hs1. Use the native mitochondrial and alternate-sequence policy of each catalogue. [UCSC downloads](https://hgdownload.soe.ucsc.edu/downloads.html) |
 | Native annotations | Use the versions pinned by each study and preserve their coordinate conventions. [UCSC hs1 data](https://hgdownload.soe.ucsc.edu/goldenPath/hs1/) |
 | Ape references | Match the curated primary assembly and chromosome labels in the [assembly manifest](../reproduction/experiments/t2t_primate_dwirf_comparison_20260913/config/nonhuman_primate_primary_assemblies.tsv). [T2T ape assemblies](https://github.com/marbl/Primates) |
-| DW-IRF call and arm-union files | Reserved dataset DOI [10.5281/zenodo.24568340](https://doi.org/10.5281/zenodo.24568340). [Formats and filenames](../reproduction/catalogues/README.md) |
+| DW-IRF call and arm-union files | Public dataset DOI [10.5281/zenodo.24568340](https://doi.org/10.5281/zenodo.24568340). [Zenodo record and files](https://zenodo.org/records/24568340) · [Formats and filenames](../reproduction/catalogues/README.md) |
 | External IR map | Use the Fernández-Luna et al. native hs1 map for the Alu threshold comparison. [Published data repository](https://github.com/MendelianGenomicsLIIGH/Genome-wide-maps-intrachromosomal-repeats-in-three-human-genome-assemblies) |
 | TCGA | dbGaP study `phs000178.v11.p8`. Retrieve authorized GRCh38 SNV, CNA and SV products, then supply the exact cohort manifests. [NCI GDC access](https://gdc.cancer.gov/access-data/obtaining-access-controlled-data) |
 | HPRC | Use Release 2 CHM13v2-based SNV/PAV VCFs, matching callable regions, and Release 2 Y assemblies. [HPRC data access](https://humanpangenome.org/hprc-data-release-2/) |

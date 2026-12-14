@@ -8,7 +8,10 @@
 /*                                                             */
 /***************************************************************/
 
-/* Modified for DW-IRF, introduced June 2026. See docs/licensing.md. */
+/* Modified for DW-IRF, introduced June 2026. Source snapshot: 2026-11-26.
+ * Derived from IRF 3.09 (GNU AGPL v3 or later). See docs/licensing.md.
+ * Archit Patil's original DW-IRF contributions: AGPL-3.0-or-later.
+ */
 
 #include <stdio.h>
 #include <stddef.h> /* has size_t definition */

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Archit Patil's original DW-IRF contributions: AGPL-3.0-or-later.
+# See docs/licensing.md for scope and attribution.
 """Run the self-contained Distance-Windowed IRF implementation.
 
 This wrapper does not call or patch tools/IRF-src. It builds and runs only

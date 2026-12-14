@@ -7,9 +7,10 @@ import argparse
 import csv
 import math
 import os
+import tempfile
 from pathlib import Path
 
-os.environ.setdefault("MPLCONFIGDIR", "/tmp/tcga_sv_ir_matplotlib")
+os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "tcga_sv_ir_matplotlib"))
 import matplotlib
 
 matplotlib.use("Agg")

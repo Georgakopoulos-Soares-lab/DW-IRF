@@ -21,7 +21,11 @@ cat "$scratch/sweep/post_alignout_filter/compact_filter_summary.json"
 
 The sweep creates per-D run directories and a compact catalogue under `post_alignout_filter/tables/`. Its arm threshold applies to both arms. The postprocessor exact-deduplicates across windows, then removes a call when both its arms are contained in a better or equal same-orientation call. An overlapping call can survive. The shared cache can suppress a duplicate during scanning, so per-window intermediate counts can vary with scheduling. See [compact postprocessing](tacc/POSTPROCESSING.md).
 
-Use a scratch filesystem with enough space for real sweeps. For cluster jobs, set the site account, partition and scratch location and use the Slurm scripts in `tacc/`. The local command above does not submit jobs.
+### Planning whole-genome sweeps
+
+Estimate compute time using the number of chromosomes and distance windows in the chosen grid. Benchmark representative chromosomes and windows with the planned settings before scheduling the full sweep. Measure memory at the intended worker count, because each active window has a scanner process and the shared cache also uses memory. Size scratch storage for reference inputs, per-window intermediates, and consolidated outputs. The demo timings are for one small FASTA and one distance window.
+
+For cluster jobs, set the site account, partition and scratch location and use the Slurm scripts in `tacc/`. The local command above does not submit jobs.
 
 ## Scanner settings
 

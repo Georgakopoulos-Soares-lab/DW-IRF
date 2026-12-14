@@ -4,8 +4,20 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 EXPERIMENT="$(cd "$SCRIPT_DIR/.." && pwd)"
 REPO_ROOT="$(cd "$EXPERIMENT/../.." && pwd)"
-SOURCE_EXPERIMENT="$REPO_ROOT/experiments/p1_hprc_10sample"
-SOURCE_SCRIPTS="$SOURCE_EXPERIMENT/scripts"
+SOURCE_SCRIPTS="${DWIRF_P1_SOURCE_SCRIPTS:-$REPO_ROOT/experiments/p1_hprc_10sample/scripts}"
+
+for helper in select_samples.py fetch_ncbi_reports.py run_with_memory_guard.sh; do
+  if [[ ! -f "$SOURCE_SCRIPTS/$helper" ]]; then
+    printf 'Missing P1 helper %s. Set DWIRF_P1_SOURCE_SCRIPTS to the original helper directory.\n' "$helper" >&2
+    exit 1
+  fi
+done
+for manifest in assemblies_release2_v1.0.index.csv hprc_release2_sample_metadata.csv; do
+  if [[ ! -f "$EXPERIMENT/metadata/$manifest" ]]; then
+    printf 'Missing P1 input %s. Stage the original manifest in %s/metadata.\n' "$manifest" "$EXPERIMENT" >&2
+    exit 1
+  fi
+done
 
 SELECTED="$EXPERIMENT/male_chrY_haplotypes.tsv"
 FULL_CANDIDATES="$EXPERIMENT/metadata/chrY_candidate_contigs.male_hap1.tsv"

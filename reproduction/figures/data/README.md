@@ -57,13 +57,13 @@ CHM13v2 mirror-repeat arm coverage and arm/spacer geometry for the completed, D-
 
 ## Plotting
 
-Install the [optional plotting dependencies](../../../docs/reproduction.md#figures-from-processed-tables), then run:
+Install the [optional plotting dependencies](../../../docs/reproduction.md#figures-from-processed-data), then run:
 
 ```bash
 python reproduction/figures/data/plotter.py tcga_sv
 ```
 
-Supporting plots read the processed data in their bundle. Shared styling is in `plot_common.py`; every script saves an editable PDF and a PNG at an explicit 300 DPI.
+Supporting plots read the processed data in their bundle. `environment.tsv` records a historical plotting environment. Use the pinned dependencies in the reproduction guide for the verified clean build. Shared styling is in `plot_common.py`; every script saves an editable PDF and a PNG at an explicit 300 DPI.
 
 ## Scope
 

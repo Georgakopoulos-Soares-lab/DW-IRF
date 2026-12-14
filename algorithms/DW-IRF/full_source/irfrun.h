@@ -1,3 +1,8 @@
+/* Modified for DW-IRF in the 2026-11-26 source snapshot.
+ * Derived from IRF 3.09 (GNU AGPL v3 or later). See docs/licensing.md.
+ * Archit Patil's original DW-IRF contributions: AGPL-3.0-or-later.
+ */
+
 /**************************************************************
 *   trfrun.h :  This file contains the code that calls the IRF
 *               algorithm.

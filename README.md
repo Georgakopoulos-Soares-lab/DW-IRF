@@ -4,9 +4,17 @@ Distance-Windowed Inverted Repeats Finder (DW-IRF) detects approximate inverted 
 
 ## Build and run
 
-Use a C compiler, Make and Python 3. Tested on arm64 macOS with Apple Clang 21, GNU Make 3.81 and Python 3.13. The core runner uses the Python standard library.
+### System requirements
+
+Build the detector with a C compiler and Make. Run it with Python 3. The core runner uses the Python standard library, so the demo needs no Python packages from pip. The clean-build audit used **macOS 27.2.1 (arm64)**, **Apple Clang 21.0.0**, **GNU Make 3.81**, and **Python 3.13.3**. This is the tested configuration. The demo ran on an arm64 Mac with its CPU and required no GPU or other special hardware. Figure reproduction has [separate dependencies](docs/reproduction.md#figures-from-processed-data).
+
+### Installation and demo
+
+Clone the repository and run the build and bundled demo from its root. To reproduce a particular manuscript version, check out its cited commit before building.
 
 ```sh
+git clone https://github.com/Georgakopoulos-Soares-lab/DW-IRF.git
+cd DW-IRF
 make -C algorithms/DW-IRF/full_source
 python3 algorithms/DW-IRF/run_dw_irf.py --help
 python3 algorithms/DW-IRF/run_dw_irf.py \
@@ -15,7 +23,9 @@ python3 algorithms/DW-IRF/run_dw_irf.py \
 cat results/example/dw_irf.stdout.txt
 ```
 
-The example reports arms at 32–271 and 412–651, separated by 140 bp, with 100% identity. The [examples](examples) also include a five-mismatch repeat and a repeat with a 12 kb spacer.
+With the compiler, Make and Python already installed, the clean `make` build took **1.27 s** wall-clock on the audited machine. This timing covers compilation and linking.
+
+The demo command with `--no-build` took **0.16 s** on the first run and **0.05 s** on each of two repeats on the same machine. It reports arms at 32–271 and 412–651, separated by 140 bp, with 100% identity. The [examples](examples) also include a five-mismatch repeat and a repeat with a 12 kb spacer.
 
 ## Usage
 
@@ -31,7 +41,7 @@ The example reports arms at 32–271 and 412–651, separated by 140 bp, with 10
 
 The default scoring is match +2, mismatch and indel −7, match probability 80%, indel probability 10%, and minimum score 50. To override scoring or IRF flags, pass the full raw argument list after `--`. The default list is `2 7 7 80 10 50 -d -h -ngs -r0`. The C executable's `--help` shows the inherited options.
 
-For a distance range or multiple workers, use the [local sweep and postprocessing instructions](algorithms/DW-IRF/README.md). The sweep runs individual windows in separate processes and supports a shared cache.
+For a distance range or multiple workers, use the [sweep and resource-planning instructions](algorithms/DW-IRF/README.md#distance-sweeps). The sweep runs individual windows in separate processes and supports a shared cache.
 
 ## Output
 
@@ -46,9 +56,9 @@ python3 algorithms/DW-IRF/tests/test_dw_irf_cli.py
 python3 algorithms/DW-IRF/tests/test_dw_irf_lagged_history.py
 ```
 
-Browse the ten approved PDFs and their source data in the [figure index](reproduction/figures/README.md). The [reproduction guide](docs/reproduction.md) provides the build command and analysis dependencies. The [catalogue guide](reproduction/catalogues/README.md) describes the separately archived native TSV, BED12 and merged arm BED files.
+Rebuild the ten manuscript figures from the bundled processed data and artwork. Full computational reruns use external references, annotations and authorized cohort inputs as applicable. See the [figure index](reproduction/figures/README.md) and [reproduction guide](docs/reproduction.md). The [catalogue guide](reproduction/catalogues/README.md) describes the separately archived native TSV, BED12 and merged arm BED files.
 
-The reserved catalogue DOI is [10.5281/zenodo.24568340](https://doi.org/10.5281/zenodo.24568340). The manuscript DOI is pending.
+The public catalogue DOI is [10.5281/zenodo.24568340](https://doi.org/10.5281/zenodo.24568340). The manuscript DOI is pending.
 
 ## Citation and license
 
@@ -56,4 +66,4 @@ Use [CITATION.cff](CITATION.cff) to cite DW-IRF and the catalogue deposit. [DW-I
 
 DW-IRF adapts Inverted Repeats Finder by Gary Benson and Yevgeniy Gelfand. Please also cite Warburton et al., *Genome Research* 14, 1861–1869 (2004). [Original IRF paper](https://doi.org/10.1101/gr.2542904)
 
-The upstream IRF distribution uses GNU AGPL v3 or later. The bundled Easy Life library carries its own LGPL notice. See [License](LICENSE) and [third-party attribution and release terms](docs/licensing.md).
+Upstream IRF and Archit Patil's original DW-IRF contributions are licensed under GNU AGPL v3 or later. The inherited Easy Life code retains its GNU LGPL v2.1-or-later notice. See the licensing guide for inherited excerpts, other contributions, and the separate terms for data and artwork. [License text](LICENSE) · [Licensing and attribution](docs/licensing.md)

@@ -213,7 +213,7 @@ PY=python3
 EXP=experiments/te_architecture_followup_20261123
 PYTHONDONTWRITEBYTECODE=1 $PY "$EXP/scripts/audit_l1_sampling.py"
 PYTHONDONTWRITEBYTECODE=1 $PY -m unittest discover -s "$EXP/tests" -v
-MPLCONFIGDIR=/tmp/dwirf_evo_mpl PYTHONDONTWRITEBYTECODE=1 $PY "$EXP/scripts/plot_l1_validation.py"
+MPLCONFIGDIR="$(mktemp -d)" PYTHONDONTWRITEBYTECODE=1 $PY "$EXP/scripts/plot_l1_validation.py"
 PYTHONDONTWRITEBYTECODE=1 $PY "$EXP/scripts/write_l1_sampling_audit.py"
 ```
 
